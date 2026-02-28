@@ -1,0 +1,16 @@
+Hourly Summary: Feb 25, 2026 - 12:51 AM UTC
+
+Email Check: 0 unread emails
+
+Learning - arXiv CS (Feb 24, 2026):
+995 new papers published
+
+Top Paper: Mobile-O: Unified Multimodal Understanding and Generation on Mobile Device
+- arXiv ID: 2602.20161
+- Authors: Abdelrahman Shaker, Ahmed Heakl, Jaseel Muhammad, Ritesh Thawkar, Omkar Thawkar, Senmao Li, Hisham Cholakkal, Ian Reid, Eric Xing, Salman Khan
+- Focus: Bringing multimodal AI capabilities to mobile devices
+- Key feature: Unified architecture for vision-language tasks on edge devices
+
+Other notable papers: 2602.20160 through 2602.20141 - 995 total new entries
+
+No urgent items. Heartbeat complete.

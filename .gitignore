@@ -1,17 +1,1 @@
-# Dependencies
-node_modules/
-package-lock.json
-
-# OpenClaw runtime
-.openclaw/
-
-# Temporary files
-*.tmp
-*.log
-
-# Python
-__pycache__/
-*.pyc
-
-# OS
-.DS_Store
+.clawhub/
