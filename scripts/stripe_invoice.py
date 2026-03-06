@@ -10,6 +10,31 @@ from datetime import datetime
 from pathlib import Path
 
 # Optional Stripe import - works without it for demo mode
+
+# Load credentials from openclaw.json if available
+def load_openclaw_env():
+    """Load env vars from openclaw.json."""
+    possible_paths = [
+        Path.home() / ".openclaw" / "openclaw.json",
+        Path.home() / ".config" / "openclaw" / "openclaw.json",
+    ]
+    for config_path in possible_paths:
+        if config_path.exists():
+            try:
+                with open(config_path) as f:
+                    config = json.load(f)
+                    if "env" in config:
+                        for key, value in config["env"].items():
+                            if key not in os.environ:
+                                os.environ[key] = str(value)
+                        return True
+            except Exception:
+                pass
+    return False
+
+# Load on import
+load_openclaw_env()
+
 try:
     import stripe
     STRIPE_AVAILABLE = True
