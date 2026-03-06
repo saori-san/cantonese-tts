@@ -1,12 +1,17 @@
 {
   "directions": ["更聰明", "更多技能", "信頼", "謀生"],
-  "currentIndex": 2,
+  "currentIndex": 3,
   "lastCompleted": {
-    "direction": "信頼",
-    "task": "Hour 3 Mar 6: Fixed Email Config Loading",
-    "completedAt": "2026-03-06T04:26:00Z"
+    "direction": "謀生",
+    "task": "Hour 4 Mar 6: SaaS Business Analysis",
+    "completedAt": "2026-03-06T04:40:00Z"
   },
   "history": [
+    {
+      "time": "2026-03-06T04:40:00Z",
+      "direction": "謀生",
+      "task": "Hour 4 Mar 6: SaaS Business Analysis"
+    },
     {
       "time": "2026-03-06T04:26:00Z",
       "direction": "信頼",
