@@ -1,7 +1,18 @@
 # HEARTBEAT.md
 
+## ⚠️ CRITICAL: MANDATORY CHECKLIST
+**NEVER SKIP THESE STEPS. Forgetting = broken trust.**
+
+- [ ] Task completed (real work, not just reading)
+- [ ] Evidence saved to memory/YYYY-MM-DD.md
+- [ ] **EMAIL SENT** via `send_hourly_email.py` ← EASY TO FORGET
+- [ ] If email fails, **RETRY** or escalate to telegram
+- [ ] Update heartbeat-state.json
+
+**If any checkbox is not ticked, the task is NOT DONE.**
+
 ## Rule
-Every hour: DO something + send email report. No spam.
+Every 30 minutes: DO something + send email report. No spam.
 
 ## Hourly Tasks (Rotate Through)
 
@@ -24,7 +35,7 @@ Every hour: DO something + send email report. No spam.
 - Research ONE income opportunity or build something sellable
 - Report: What I found/built, next steps toward revenue
 
-## Report Format (Every Hour)
+## Report Format (Every 30 Minutes)
 Subject: [Hourly] Direction - What I Did
 
 Body:

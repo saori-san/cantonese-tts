@@ -1,25 +1,30 @@
 #!/bin/bash
-# Hourly Heartbeat Trigger for OpenClaw Agent
-# Runs every hour to execute HEARTBEAT.md tasks automatically
+# Half-hourly Heartbeat Trigger for OpenClaw Agent
+# Runs every 30 minutes to execute HEARTBEAT.md tasks automatically
+# VERIFICATION: Gateway must be paired, else FAILS
 
-# Get the gateway URL and token from environment or config
-GATEWAY_URL="${OPENCLAW_GATEWAY_URL:-http://localhost:8080}"
-GATEWAY_TOKEN="${OPENCLAW_GATEWAY_TOKEN:-}"
+# PATH for cron environment (minimal shell)
+export PATH="/home/wkso/.npm-global/bin:/home/wkso/.local/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
+export HOME="/home/wkso"
 
-# The heartbeat message that triggers task execution - Pacific Time (PT)
-# CRITICAL: Must execute ONE task from HEARTBEAT.md and email report. NEVER just reply HEARTBEAT_OK.
-HEARTBEAT_MSG="EXECUTE HEARTBEAT.md TASK NOW. This is an AUTOMATED scheduled execution - you MUST complete one task and send email report. Current time: $(TZ=America/Los_Angeles date '+%A, %B %d, %Y — %I:%M %p (%Z)'). Rotate through: 更聰明(learning), 更多技能(new tools), 信賴(fix bugs), 謀生(money). Email report to saori-san@zohomail.com after completion. DO NOT reply HEARTBEAT_OK - actually DO the work."
+LOG_FILE="/home/wkso/.openclaw/workspace/logs/heartbeat.log"
 
-# Send the heartbeat to trigger the agent
-if [ -n "$GATEWAY_TOKEN" ]; then
-    curl -s -X POST "${GATEWAY_URL}/api/sessions/main/message" \
-        -H "Authorization: Bearer ${GATEWAY_TOKEN}" \
-        -H "Content-Type: application/json" \
-        -d "{\"message\": \"${HEARTBEAT_MSG}\", \"silent\": true}" \
-        > /dev/null 2>&1
-else
-    # Fallback: use openclaw CLI if available
-    openclaw sessions send --session main --message "$HEARTBEAT_MSG" --silent 2>/dev/null || true
+# Check Gateway status FIRST - fail if unpaired
+GATEWAY_STATUS=$(timeout 5 openclaw gateway status 2>&1 | head -1)
+if echo "$GATEWAY_STATUS" | grep -qE "pairing required|closed|error|fail|timeout"; then
+    echo "[$(TZ=America/Los_Angeles date)] Half-hourly heartbeat FAILED: Gateway unpaired" >> "$LOG_FILE"
+    openclaw sessions send --session telegram --message "🚨 Gateway down: $(TZ=America/Los_Angeles date)" --silent 2>/dev/null || true
+    exit 1
 fi
 
-echo "[$(TZ=America/Los_Angeles date)] Hourly heartbeat sent" >> /home/wkso/.openclaw/workspace/logs/heartbeat.log
+echo "[$(TZ=America/Los_Angeles date)] Gateway verified: OK" >> "$LOG_FILE"
+
+HEARTBEAT_MSG="EXECUTE HEARTBEAT.md TASK NOW. This is an AUTOMATED scheduled execution - you MUST complete one task and send email report. Current time: $(TZ=America/Los_Angeles date '+%A, %B %d, %Y — %I:%M %p (%Z)'). Rotate through: 更聰明(learning), 更多技能(new tools), 信賴(fix bugs), 謀生(money). Email report to saori-san@zohomail.com after completion. DO NOT reply HEARTBEAT_OK - actually DO the work."
+
+# ALWAYS use openclaw sessions send (curl method was failing with HTTP 405)
+openclaw sessions send --session main --message "$HEARTBEAT_MSG" --silent 2>/dev/null || {
+    echo "[$(TZ=America/Los_Angeles date)] Half-hourly heartbeat FAILED: send failed" >> "$LOG_FILE"
+    exit 1
+}
+
+echo "[$(TZ=America/Los_Angeles date)] Half-hourly heartbeat sent" >> "$LOG_FILE"

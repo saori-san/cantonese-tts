@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Invoice INV-20260303-001</title>
+    <style>
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; color: #333; }
+        .header { border-bottom: 3px solid #6366f1; padding-bottom: 20px; margin-bottom: 30px; }
+        .invoice-title { font-size: 28px; color: #6366f1; margin: 0; }
+        .invoice-meta { margin-top: 10px; color: #666; }
+        .client-info { margin: 20px 0; padding: 15px; background: #f8fafc; border-radius: 8px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th { background: #6366f1; color: white; text-align: left; padding: 12px; }
+        td { padding: 12px; border-bottom: 1px solid #e5e7eb; }
+        .totals { margin-top: 20px; text-align: right; padding: 20px; background: #f8fafc; border-radius: 8px; }
+        .total-row { font-size: 20px; font-weight: bold; color: #6366f1; }
+        .notes { margin-top: 30px; padding: 15px; background: #f8fafc; border-radius: 8px; }
+        .qr-code { margin-top: 30px; padding: 20px; background: #f8fafc; border-radius: 8px; text-align: center; }
+        .qr-code img { width: 200px; height: 200px; margin: 10px 0; }
+        .pay-button { 
+            display: inline-block; 
+            background: #6366f1; 
+            color: white; 
+            padding: 12px 30px; 
+            border-radius: 6px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            margin-top: 10px;
+        }
+        .pay-button:hover { background: #4f46e5; }
+        .payment-section { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; margin-top: 30px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1 class="invoice-title">INVOICE</h1>
+        <div class="invoice-meta">
+            <strong>Invoice #:</strong> INV-20260303-001<br>
+            <strong>Issue Date:</strong> 2026-03-03<br>
+            <strong>Due Date:</strong> 2026-03-17
+        </div>
+    </div>
+    
+    <div class="client-info">
+        <strong>Bill To:</strong><br>
+        TechCorp Industries<br>
+        billing@techcorp.example
+    </div>
+    
+    <table>
+        <thead>
+            <tr><th>Description</th><th>Qty</th><th>Unit Price</th><th>Total</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>AI Content Generation - Blog Posts (5 articles)</td><td>5</td><td>$150.00</td><td>$750.00</td></tr>
+<tr><td>AI Chatbot Integration & Training</td><td>1</td><td>$800.00</td><td>$800.00</td></tr>
+<tr><td>Monthly AI Consulting Retainer</td><td>1</td><td>$500.00</td><td>$500.00</td></tr>
+        </tbody>
+    </table>
+    
+    <div class="payment-section">
+        <div class="totals" style="flex: 1;">
+            <div><strong>Subtotal:</strong> $2050.00</div>
+            <div><strong>Tax (8%):</strong> $164.00</div>
+            <div class="total-row"><strong>Total Due:</strong> $2214.00</div>
+        </div>
+        
+        <div class="qr-code">
+            <p><strong>Scan to Pay:</strong></p>
+            <img src="data:image/png;base64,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" alt="Payment QR Code" />
+            <p><a href="https://pay.stripe.com/test/invoice_205000_20260303" class="pay-button">Pay $2214.00</a></p>
+        </div>
+        
+    </div>
+    
+    <div class="notes"><strong>Notes:</strong> Payment via bank transfer, Stripe, or scan the QR code. Thank you for your business!</div>
+</body>
+</html>

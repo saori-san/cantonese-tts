@@ -1,0 +1,92 @@
+[
+  {
+    "id": 47196582,
+    "title": "Cognitive Debt: When Velocity Exceeds Comprehension",
+    "url": "https://www.rockoder.com/beyondthecode/cognitive-debt-when-velocity-exceeds-comprehension/",
+    "score": 235,
+    "by": "pagade",
+    "time": 1772293150,
+    "descendants": 97
+  },
+  {
+    "id": 47197267,
+    "title": "Obsidian Sync now has a headless client",
+    "url": "https://help.obsidian.md/sync/headless",
+    "score": 118,
+    "by": "adilmoujahid",
+    "time": 1772296313,
+    "descendants": 43
+  },
+  {
+    "id": 47195371,
+    "title": "Addressing Antigravity Bans and Reinstating Access",
+    "url": "https://github.com/google-gemini/gemini-cli/discussions/20632",
+    "score": 120,
+    "by": "RyanShook",
+    "time": 1772286613,
+    "descendants": 96
+  },
+  {
+    "id": 47197595,
+    "title": "Verified Spec-Driven Development (VSDD)",
+    "url": "https://gist.github.com/dollspace-gay/d8d3bc3ecf4188df049d7a4726bb2a00",
+    "score": 29,
+    "by": "todsacerdoti",
+    "time": 1772297934,
+    "descendants": 11
+  },
+  {
+    "id": 47154637,
+    "title": "New evidence that Cantor plagiarized Dedekind?",
+    "url": "https://www.quantamagazine.org/the-man-who-stole-infinity-20260225/",
+    "score": 36,
+    "by": "rbanffy",
+    "time": 1772040513,
+    "descendants": 19
+  },
+  {
+    "id": 47155526,
+    "title": "Woxi: Wolfram Mathematica Reimplementation in Rust",
+    "url": "https://github.com/ad-si/Woxi",
+    "score": 146,
+    "by": "adamnemecek",
+    "time": 1772043886,
+    "descendants": 60
+  },
+  {
+    "id": 47195123,
+    "title": "Show HN: Now I Get It \u2013 Translate scientific papers into interactive webpages",
+    "url": "https://nowigetit.us",
+    "score": 80,
+    "by": "jbdamask",
+    "time": 1772285376,
+    "descendants": 66
+  },
+  {
+    "id": 47155235,
+    "title": "Ghosts'n Goblins \u2013 \"Worse danger is ahead\"",
+    "url": "https://superchartisland.com/ghostsn-goblins/",
+    "score": 21,
+    "by": "elvis70",
+    "time": 1772042829,
+    "descendants": 5
+  },
+  {
+    "id": 47182986,
+    "title": "747s and Coding Agents",
+    "url": "https://carlkolon.com/2026/02/27/engineering-747-coding-agents/",
+    "score": 52,
+    "by": "cckolon",
+    "time": 1772212920,
+    "descendants": 14
+  },
+  {
+    "id": 47197003,
+    "title": "Show HN: SQLite for Rivet Actors \u2013 one database per agent, tenant, or document",
+    "url": "https://github.com/rivet-dev/rivet",
+    "score": 19,
+    "by": "NathanFlurry",
+    "time": 1772295118,
+    "descendants": 4
+  }
+]

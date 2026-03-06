@@ -1,0 +1,18 @@
+# AI Digest Service Dependencies
+# Install with: pip install -r requirements.txt
+
+# Async HTTP client for HN fetching
+aiohttp>=3.9.0
+
+# Async file operations
+aiofiles>=23.0.0
+
+# Email (using built-in smtplib, but keep for reference)
+# No external email deps needed - using stdlib smtplib
+
+# Date/time parsing (if needed for HN timestamps)
+python-dateutil>=2.8.0
+
+# Development tools (optional)
+# pytest>=7.0.0
+# pytest-asyncio>=0.21.0

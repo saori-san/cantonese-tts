@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-03-01T01:18:00Z",
+  "model": "gemini-2.5-flash",
+  "stories": [
+    {
+      "title": "We do not think Anthropic should be designated as a supply chain risk",
+      "url": "https://twitter.com/OpenAI/status/2027846016423321831",
+      "score": 190,
+      "descendants": 64,
+      "summary_source": "gemini"
+    },
+    {
+      "title": "The Windows 95 user interface: A case study in usability engineering (1996)",
+      "url": "https://dl.acm.org/doi/fullHtml/10.1145/238386.238611",
+      "score": 117,
+      "descendants": 62,
+      "summary_source": "gemini"
+    },
+    {
+      "title": "MinIO Is Dead, Long Live MinIO",
+      "url": "https://blog.vonng.com/en/db/minio-resurrect/",
+      "score": 190,
+      "descendants": 67,
+      "summary_source": "gemini"
+    }
+  ]
+}

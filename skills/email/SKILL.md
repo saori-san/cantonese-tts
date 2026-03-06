@@ -42,5 +42,10 @@ For Gmail accounts, you need an **App Password** (not your regular password):
 
 ## Default Credentials (Stored in memory/email-account.md)
 
-- Email: realNotABotAssistant@gmail.com
-- Password: [stored separately]
+- **Sending:** saori-san@zohomail.com (Zoho Mail) — ACTIVE ✅
+- **Receiving:** armchannel12345@gmail.com (user's Gmail)
+- Password: [stored in openclaw.json env]
+
+## Important: Gmail is NOT for Bots
+
+**Lesson learned:** Google bans accounts used for automation. Use Zoho Mail instead.

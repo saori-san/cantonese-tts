@@ -1,0 +1,27 @@
+{
+  "invoice_number": "INV-20260303-001",
+  "client_name": "TechCorp Industries",
+  "client_email": "billing@techcorp.example",
+  "issue_date": "2026-03-03",
+  "due_date": "2026-03-17",
+  "line_items": [
+    {
+      "description": "AI Content Generation - Blog Posts (5 articles)",
+      "quantity": 5,
+      "unit_price": 150.0
+    },
+    {
+      "description": "AI Chatbot Integration & Training",
+      "quantity": 1,
+      "unit_price": 800.0
+    },
+    {
+      "description": "Monthly AI Consulting Retainer",
+      "quantity": 1,
+      "unit_price": 500.0
+    }
+  ],
+  "tax_rate": 0.08,
+  "notes": "Payment via bank transfer, Stripe, or scan the QR code. Thank you for your business!",
+  "payment_link": "https://pay.stripe.com/test/invoice_205000_20260303"
+}

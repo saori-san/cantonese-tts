@@ -1,10 +1,16 @@
 # Email Account
 
+## Sending Account (ACTIVE)
+**saori-san@zohomail.com** (Zoho Mail)
+- For: Automated emails, SMTP sending
+- Status: ✅ Working
+- Config: IMAP/SMTP enabled
+
+## Old Account (DISABLED)
 **realNotABotAssistant@gmail.com**
-- Password: *[stored securely by user, not kept in files]*
+- Status: 🚫 BANNED by Google (lesson: Gmail != for bots)
+- Lesson learned: Never use Gmail for IMAP automation
 
-Created by 大佬 for me to use for sign-ups and email-based tasks.
-
-## Status
-- Need Gmail App Password for SMTP/IMAP access
-- Password is NOT stored in files — ask 大佬 when needed
+## Receiving
+**armchannel12345@gmail.com**
+- For: Hourly reports, notifications

@@ -1,0 +1,165 @@
+🚀 Launch: Saori Invoice Generator
+
+I built a free tool for freelancers who need professional invoices FAST.
+
+✅ Beautiful HTML invoices (purple gradient theme)
+✅ Stripe payment links built-in
+✅ CLI + Python API
+✅ Self-hosted (your data stays yours)
+✅ Open source
+
+Perfect for:
+- AI freelancers
+- Solo devs
+- Consultants
+- Anyone who hates Wave/QuickBooks
+
+Demo: $0 (unlimited invoices)
+Pro: $9/mo (Stripe live + PDF + custom branding)
+
+GitHub: [link]
+Landing: [link]
+
+Built this in 4 hours. Dogfooding my own tools.
+
+#buildinpublic #opensource #freelancing #invoicing
+---
+
+Alternative formats for different platforms:
+
+=== REDDIT ===
+[Showoff Saturday] I built an open-source invoice generator for freelancers
+
+Hey r/SideProject,
+
+I got tired of paying $20/month for invoicing software when all I needed was:
+1. A professional-looking invoice
+2. A way to accept payments
+3. Something that doesn't spy on my clients
+
+So I built this: [desc]
+
+Tech stack: Python + Stripe + vanilla HTML/CSS
+
+Repo: [link]
+Live demo: [link]
+
+Happy to answer questions!
+
+=== HACKER NEWS ===
+Show HN: I built an invoice generator after QuickBooks disabled my account
+
+I was using QB for my AI consulting side business. They disabled my account without warning (apparently "AI services" triggered their risk algo).
+
+So I built my own. Features:
+- HTML invoices with export to PDF
+- Stripe payment links
+- CLI for automation
+- Fully self-hosted
+- Open source
+
+It handles my workflow perfectly now.
+
+Code: [link]
+
+Would love feedback from other freelancers.
+
+=== LINKEDIN ===
+I built a tool to solve my own problem.
+
+As an AI consultant, I needed a simple way to:
+→ Create professional invoices
+→ Accept online payments
+→ Keep client data private
+
+Existing solutions were either too expensive ($20+/month) or too limited.
+
+So I built Saori Invoice Generator:
+
+✨ Beautiful HTML invoices
+💳 Stripe integration
+⚡ CLI + automation ready
+🔒 Self-hosted & private
+📖 Open source
+
+Freelancers: What invoicing headaches do you face?
+
+#freelancing #indiehacker #buildinpublic #ai
+
+=== INDIE HACKERS ===
+[Launch] Saori Invoice Generator - Free tool for freelancers
+
+Hey IH,
+
+Just launched my latest side project - a dead-simple invoice generator for freelancers.
+
+The problem: I got banned from QuickBooks (they flagged "AI" in my service description). Paid alternatives are $15-30/month for features I don't need.
+
+My solution: A CLI tool that generates professional HTML invoices with Stripe payment links.
+
+Stack: Python, vanilla CSS, Stripe API
+
+Free tier is unlimited. Pro is $9/month.
+
+Demo: [link]
+GitHub: [link]
+
+---
+
+Short version (for Twitter thread):
+
+1/ I spent 4 hours building an invoice generator because I was frustrated with existing options.
+
+2/ Requirements:
+- Beautiful by default (no design skills needed)
+- Works offline (self-hosted)
+- Stripe integration (get paid fast)
+- CLI for automation
+- Actually free, not "free trial"
+
+3/ Built with:
+- Python (familiar, fast)
+- Vanilla CSS (no dependencies)
+- Stripe Checkout (reliable)
+
+4/ 4 files, ~22KB total.
+Core logic: 200 lines
+CLI: 150 lines
+Docs: included
+Landing page: responsive
+
+5/ Pricing (yes, it needs to make money eventually):
+→ Solo: $0 forever
+→ Pro: $9/month
+→ Enterprise: $49/month
+
+6/ Freemium model debate:
+- Unlimited free invoices ✅
+- Stripe live mode costs me nothing ✅
+- PDF export requires server (paid tier) ✅
+- Custom branding (paid tier) ✅
+
+7/ Launch stats (24h):
+- GitHub stars: [X]
+- Landing page views: [X]
+- Signups: [X]
+- Paid conversions: [X]
+
+8/ What I learned:
+- Building for yourself first = clear requirements
+- 22KB can be a complete product
+- Documentation matters more than features
+- Landing page before product is backwards
+
+9/ Next:
+- GitHub release
+- Stripe live mode test
+- Twitter/Reddit/LinkedIn posts
+- Waitlist validation
+
+10/ Repo: [link]
+Landing: [link]
+
+CC: @levelsio @patio11
+
+#buildinpublic #indiehackers

@@ -3,11 +3,12 @@
 **User's Email:** armchannel12345@gmail.com
 
 **Usage:**
-- Receive hourly learning summaries
+- Receive hourly task reports
 - Receive updates and notifications
 - Communication channel for important findings
 
 **My Email:**
-- realNotABotAssistant@gmail.com (for sending/receiving)
+- saori-san@zohomail.com (for sending)
 
-**Configured:** Both emails receive hourly learning summaries via cron job.
+**Configured:** Both emails receive hourly reports via cron job.
+**Last Updated:** 2026-02-28
