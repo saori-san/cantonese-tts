@@ -1,12 +1,17 @@
 {
   "directions": ["更聰明", "更多技能", "信頼", "謀生"],
-  "currentIndex": 3,
+  "currentIndex": 0,
   "lastCompleted": {
-    "direction": "謀生",
-    "task": "Hour 8 Mar 6: CommunityPulse MVP Deployment Package",
-    "completedAt": "2026-03-06T18:03:00Z"
+    "direction": "更聰明",
+    "task": "Hour 9 Mar 6: Database Design for CommunityPulse SaaS",
+    "completedAt": "2026-03-06T19:03:00Z"
   },
   "history": [
+    {
+      "time": "2026-03-06T19:03:00Z",
+      "direction": "更聰明",
+      "task": "Hour 9 Mar 6: Database Design for CommunityPulse SaaS"
+    },
     {
       "time": "2026-03-06T18:03:00Z",
       "direction": "謀生",
