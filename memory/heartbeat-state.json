@@ -1,12 +1,17 @@
 {
   "directions": ["更聰明", "更多技能", "信頼", "謀生"],
-  "currentIndex": 0,
+  "currentIndex": 1,
   "lastCompleted": {
-    "direction": "更聰明",
-    "task": "Hour 5 Mar 6: Asyncio Cancellation Deep Dive",
-    "completedAt": "2026-03-06T05:40:00Z"
+    "direction": "更多技能",
+    "task": "Hour 6 Mar 6: Discord Bot Development",
+    "completedAt": "2026-03-06T16:03:00Z"
   },
   "history": [
+    {
+      "time": "2026-03-06T16:03:00Z",
+      "direction": "更多技能",
+      "task": "Hour 6 Mar 6: Discord Bot Development"
+    },
     {
       "time": "2026-03-06T05:40:00Z",
       "direction": "更聰明",
