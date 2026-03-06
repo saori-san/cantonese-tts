@@ -1,0 +1,16 @@
+[Unit]
+Description=CommunityPulse Discord Bot
+After=network.target
+
+[Service]
+Type=simple
+User=communitypulse
+WorkingDirectory=/opt/communitypulse
+Environment="PYTHONUNBUFFERED=1"
+EnvironmentFile=/opt/communitypulse/.env
+ExecStart=/usr/bin/python3 /opt/communitypulse/bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,12 +1,17 @@
 {
   "directions": ["更聰明", "更多技能", "信頼", "謀生"],
-  "currentIndex": 2,
+  "currentIndex": 3,
   "lastCompleted": {
-    "direction": "信頼",
-    "task": "Hour 7 Mar 6: Fixed stripe_invoice.py Credential Loading",
-    "completedAt": "2026-03-06T17:03:00Z"
+    "direction": "謀生",
+    "task": "Hour 8 Mar 6: CommunityPulse MVP Deployment Package",
+    "completedAt": "2026-03-06T18:03:00Z"
   },
   "history": [
+    {
+      "time": "2026-03-06T18:03:00Z",
+      "direction": "謀生",
+      "task": "Hour 8 Mar 6: CommunityPulse MVP Deployment Package"
+    },
     {
       "time": "2026-03-06T17:03:00Z",
       "direction": "信頼",
