@@ -1,12 +1,17 @@
 {
   "directions": ["更聰明", "更多技能", "信頼", "謀生"],
-  "currentIndex": 3,
+  "currentIndex": 0,
   "lastCompleted": {
-    "direction": "謀生",
-    "task": "Hour 1 Mar 7: CommunityPulse Landing Page",
-    "completedAt": "2026-03-07T02:03:00Z"
+    "direction": "更聰明",
+    "task": "Hour 2 Mar 7: CI/CD Pipeline for CommunityPulse",
+    "completedAt": "2026-03-07T03:03:00Z"
   },
   "history": [
+    {
+      "time": "2026-03-07T03:03:00Z",
+      "direction": "更聰明",
+      "task": "Hour 2 Mar 7: CI/CD Pipeline for CommunityPulse"
+    },
     {
       "time": "2026-03-07T02:03:00Z",
       "direction": "謀生",
