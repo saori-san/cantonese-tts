@@ -1,0 +1,14 @@
+# Agent Reliability Kit
+# Python 3.10+
+
+# Core (stdlib only - no external deps for basic usage)
+# - smtplib (built-in)
+# - json (built-in)  
+# - pathlib (built-in)
+# - datetime (built-in)
+
+# Optional: for enhanced features
+# python-dotenv>=1.0.0  # Load .env files
+# requests>=2.31.0      # HTTP API calls
+# pyyaml>=6.0.1         # YAML config support
+# schedule>=1.2.0       # Alternative to cron

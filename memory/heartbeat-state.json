@@ -1,19 +1,18 @@
 {
   "directions": ["更聰明", "更多技能", "信頼", "謀生"],
-  "currentIndex": 2,
+  "currentIndex": 0,
   "lastCompleted": {
-    "direction": "更多技能",
-    "task": "Hour 39 Mar 10 - MCP/mcporter Deep Dive",
-    "completedAt": "2026-03-10T05:56:00Z"
+    "direction": "謀生",
+    "task": "Hour 41 Mar 10 - AI Agent Reliability Kit",
+    "completedAt": "2026-03-10T16:02:00Z"
   },
   "history": [
+    {"time": "2026-03-10T16:02:00Z", "direction": "謀生", "task": "Hour 41: AI Agent Reliability Kit"},
+    {"time": "2026-03-10T15:02:00Z", "direction": "信頼", "task": "Hour 40: Timezone Bug Fix"},
     {"time": "2026-03-10T05:56:00Z", "direction": "更多技能", "task": "Hour 39: MCP/mcporter Deep Dive"},
     {"time": "2026-03-10T04:56:00Z", "direction": "更聰明", "task": "Hour 38: GH-Issues Skill Deep Dive"},
     {"time": "2026-03-10T03:53:00Z", "direction": "謀生", "task": "Hour 37: Gumroad Package"},
     {"time": "2026-03-10T02:50:00Z", "direction": "信頼", "task": "Hour 36: TS Verification"},
-    {"time": "2026-03-10T01:46:00Z", "direction": "更多技能", "task": "Hour 35: jq Tool"},
-    {"time": "2026-03-09T23:46:00Z", "direction": "更聰明", "task": "Hour 34: WebAssembly"},
-    {"time": "2026-03-09T22:46:00Z", "direction": "謀生", "task": "Hour 33: Gumroad Research"},
-    {"time": "2026-03-09T20:46:00Z", "direction": "信頼", "task": "Hour 32: Bloom Integration"}
+    {"time": "2026-03-10T01:46:00Z", "direction": "更多技能", "task": "Hour 35: jq Tool"}
   ]
 }
