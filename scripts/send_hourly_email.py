@@ -7,11 +7,12 @@ import json
 import ssl
 import smtplib
 from pathlib import Path
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 
 WORKSPACE = Path(__file__).parent.parent
+
 
 def load_openclaw_env():
     """Load env vars from openclaw.json if not already set."""
@@ -21,21 +22,21 @@ def load_openclaw_env():
         Path.home() / ".config" / "openclaw" / "openclaw.json",
         Path("/etc/openclaw/openclaw.json"),
     ]
-
     for config_path in possible_paths:
         if config_path.exists():
             try:
                 with open(config_path) as f:
                     config = json.load(f)
-                    if "env" in config:
-                        # Only set env vars that aren't already set
-                        for key, value in config["env"].items():
-                            if key not in os.environ:
-                                os.environ[key] = str(value)
-                        return True
+                if "env" in config:
+                    # Only set env vars that aren't already set
+                    for key, value in config["env"].items():
+                        if key not in os.environ:
+                            os.environ[key] = str(value)
+                return True
             except Exception as e:
                 print(f"Warning: Failed to load {config_path}: {e}")
     return False
+
 
 def get_credential(name, default=None):
     """Get credential from env, trying multiple variants."""
@@ -48,6 +49,7 @@ def get_credential(name, default=None):
         if variant in os.environ:
             return os.environ[variant]
     return default
+
 
 def send_hourly_report(direction, task, summary):
     """Send formatted hourly report via Zoho SMTP."""
@@ -64,13 +66,16 @@ def send_hourly_report(direction, task, summary):
     if not password:
         return False, "ZOHO_APP_PASSWORD not set (check openclaw.json env)"
 
+    # UTC-7 or UTC-8 depending on DST (March = UTC-7 for PT)
+    pt_tz = timezone(timedelta(hours=-7))
+    pt_time = datetime.now(pt_tz).strftime('%Y-%m-%d %H:%M:%S')
+
     subject = f"[Hourly] {direction} - {task}"
     body = f"""Hourly Task Report
 ====================
-
 Direction: {direction}
 Task: {task}
-Time: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} PT
+Time: {pt_time} PT
 Summary: {summary}
 
 ---
@@ -95,6 +100,7 @@ Summary: {summary}
     except Exception as e:
         return False, f"❌ Failed to send: {type(e).__name__}: {e}"
 
+
 if __name__ == "__main__":
     if len(sys.argv) < 4:
         print("Usage: send_hourly_email.py <direction> <task> <summary>")
@@ -104,7 +110,6 @@ if __name__ == "__main__":
     direction = sys.argv[1]
     task = sys.argv[2]
     summary = sys.argv[3]
-
     success, msg = send_hourly_report(direction, task, summary)
     print(msg)
     sys.exit(0 if success else 1)

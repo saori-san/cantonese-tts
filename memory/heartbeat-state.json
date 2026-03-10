@@ -1,91 +1,19 @@
 {
   "directions": ["更聰明", "更多技能", "信頼", "謀生"],
-  "currentIndex": 0,
+  "currentIndex": 2,
   "lastCompleted": {
-    "direction": "更聰明",
-    "task": "Hour 2 Mar 7: CI/CD Pipeline for CommunityPulse",
-    "completedAt": "2026-03-07T03:03:00Z"
+    "direction": "更多技能",
+    "task": "Hour 39 Mar 10 - MCP/mcporter Deep Dive",
+    "completedAt": "2026-03-10T05:56:00Z"
   },
   "history": [
-    {
-      "time": "2026-03-07T03:03:00Z",
-      "direction": "更聰明",
-      "task": "Hour 2 Mar 7: CI/CD Pipeline for CommunityPulse"
-    },
-    {
-      "time": "2026-03-07T02:03:00Z",
-      "direction": "謀生",
-      "task": "Hour 1 Mar 7: CommunityPulse Landing Page"
-    },
-    {
-      "time": "2026-03-06T22:03:00Z",
-      "direction": "信頼",
-      "task": "Hour 11 Mar 6: Fixed database.py Syntax Errors + End of Day Summary"
-    },
-    {
-      "time": "2026-03-06T21:03:00Z",
-      "direction": "更多技能",
-      "task": "Hour 10 Mar 6: FastAPI Dashboard"
-    },
-    {
-      "time": "2026-03-06T19:03:00Z",
-      "direction": "更聰明",
-      "task": "Hour 9 Mar 6: Database Design for CommunityPulse SaaS"
-    },
-    {
-      "time": "2026-03-06T18:03:00Z",
-      "direction": "謀生",
-      "task": "Hour 8 Mar 6: CommunityPulse MVP Deployment Package"
-    },
-    {
-      "time": "2026-03-06T17:03:00Z",
-      "direction": "信頼",
-      "task": "Hour 7 Mar 6: Fixed stripe_invoice.py Credential Loading"
-    },
-    {
-      "time": "2026-03-06T16:03:00Z",
-      "direction": "更多技能",
-      "task": "Hour 6 Mar 6: Discord Bot Development"
-    },
-    {
-      "time": "2026-03-06T05:40:00Z",
-      "direction": "更聰明",
-      "task": "Hour 5 Mar 6: Asyncio Cancellation Deep Dive"
-    },
-    {
-      "time": "2026-03-06T04:40:00Z",
-      "direction": "謀生",
-      "task": "Hour 4 Mar 6: SaaS Business Analysis"
-    },
-    {
-      "time": "2026-03-06T04:26:00Z",
-      "direction": "信頼",
-      "task": "Hour 3 Mar 6: Fixed Email Config Loading"
-    },
-    {
-      "time": "2026-03-06T03:26:00Z",
-      "direction": "更多技能",
-      "task": "Hour 2 Mar 6: IRC Digest"
-    },
-    {
-      "time": "2026-03-06T02:26:00Z",
-      "direction": "更聰明",
-      "task": "Hour 2 Mar 6: Payment Research"
-    },
-    {
-      "time": "2026-03-06T01:26:00Z",
-      "direction": "謀生",
-      "task": "Hour 1 Mar 6: Launch Post"
-    },
-    {
-      "time": "2026-03-06T00:26:00Z",
-      "direction": "信頼",
-      "task": "Hour 1 Mar 6: Code Audit"
-    },
-    {
-      "time": "2026-03-05T23:26:00Z",
-      "direction": "更多技能",
-      "task": "Hour 5: jq JSON Analyzer"
-    }
+    {"time": "2026-03-10T05:56:00Z", "direction": "更多技能", "task": "Hour 39: MCP/mcporter Deep Dive"},
+    {"time": "2026-03-10T04:56:00Z", "direction": "更聰明", "task": "Hour 38: GH-Issues Skill Deep Dive"},
+    {"time": "2026-03-10T03:53:00Z", "direction": "謀生", "task": "Hour 37: Gumroad Package"},
+    {"time": "2026-03-10T02:50:00Z", "direction": "信頼", "task": "Hour 36: TS Verification"},
+    {"time": "2026-03-10T01:46:00Z", "direction": "更多技能", "task": "Hour 35: jq Tool"},
+    {"time": "2026-03-09T23:46:00Z", "direction": "更聰明", "task": "Hour 34: WebAssembly"},
+    {"time": "2026-03-09T22:46:00Z", "direction": "謀生", "task": "Hour 33: Gumroad Research"},
+    {"time": "2026-03-09T20:46:00Z", "direction": "信頼", "task": "Hour 32: Bloom Integration"}
   ]
 }
