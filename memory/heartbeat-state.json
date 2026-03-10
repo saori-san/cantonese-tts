@@ -2,11 +2,12 @@
   "directions": ["更聰明", "更多技能", "信頼", "謀生"],
   "currentIndex": 0,
   "lastCompleted": {
-    "direction": "謀生",
-    "task": "Hour 41 Mar 10 - AI Agent Reliability Kit",
-    "completedAt": "2026-03-10T16:02:00Z"
+    "direction": "更聰明",
+    "task": "Hour 42 Mar 10 - HNSW Vector Search Deep Dive",
+    "completedAt": "2026-03-10T17:02:00Z"
   },
   "history": [
+    {"time": "2026-03-10T17:02:00Z", "direction": "更聰明", "task": "Hour 42: HNSW Vector Search Deep Dive"},
     {"time": "2026-03-10T16:02:00Z", "direction": "謀生", "task": "Hour 41: AI Agent Reliability Kit"},
     {"time": "2026-03-10T15:02:00Z", "direction": "信頼", "task": "Hour 40: Timezone Bug Fix"},
     {"time": "2026-03-10T05:56:00Z", "direction": "更多技能", "task": "Hour 39: MCP/mcporter Deep Dive"},
