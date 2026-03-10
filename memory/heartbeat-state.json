@@ -1,12 +1,13 @@
 {
   "directions": ["更聰明", "更多技能", "信頼", "謀生"],
-  "currentIndex": 0,
+  "currentIndex": 1,
   "lastCompleted": {
-    "direction": "更聰明",
-    "task": "Hour 42 Mar 10 - HNSW Vector Search Deep Dive",
-    "completedAt": "2026-03-10T17:02:00Z"
+    "direction": "更多技能",
+    "task": "Hour 43 Mar 10 - Trigram Text Search",
+    "completedAt": "2026-03-10T18:02:00Z"
   },
   "history": [
+    {"time": "2026-03-10T18:02:00Z", "direction": "更多技能", "task": "Hour 43: Trigram Text Search"},
     {"time": "2026-03-10T17:02:00Z", "direction": "更聰明", "task": "Hour 42: HNSW Vector Search Deep Dive"},
     {"time": "2026-03-10T16:02:00Z", "direction": "謀生", "task": "Hour 41: AI Agent Reliability Kit"},
     {"time": "2026-03-10T15:02:00Z", "direction": "信頼", "task": "Hour 40: Timezone Bug Fix"},
