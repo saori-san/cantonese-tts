@@ -1,0 +1,17 @@
+# Autonomous Account Registration Toolkit
+# Python 3.10+
+
+# Browser automation
+playwright>=1.42.0
+
+# Proxy management
+requests[socks]>=2.31.0
+
+# Configuration
+pyyaml>=6.0.1
+
+# Email handling
+imaplib2>=3.6
+
+# CAPTCHA solving (optional)
+# 2captcha-python>=1.1.3
