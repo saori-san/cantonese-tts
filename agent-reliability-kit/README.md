@@ -1,4 +1,14 @@
+<div align="center">
+
 # 🤖 AI Agent Reliability Kit
+
+[![Tests](https://github.com/yourusername/agent-reliability-kit/actions/workflows/test.yml/badge.svg)](https://github.com/yourusername/agent-reliability-kit/actions)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+**Never lose a task. Never miss a heartbeat. Never guess what your AI did.**
+
+</div>
 
 **Never lose a task. Never miss a heartbeat. Never guess what your AI did.**
 

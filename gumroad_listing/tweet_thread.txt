@@ -1,0 +1,66 @@
+Tweet 1/5 🧵
+Just launched: MCP Server Template v2.0
+
+Build MCP servers in minutes, not hours.
+
+Perfect for Claude Desktop extensions, Discord bots, AI tools.
+
+$49 • Instant download
+
+👇 Thread
+
+---
+
+Tweet 2/5
+
+What's MCP?
+
+Model Context Protocol = how AI assistants talk to tools.
+
+Discord uses it. Claude uses it.
+
+Building from scratch = boilerplate hell.
+
+This template = production-ready in 10 minutes.
+
+---
+
+Tweet 3/5
+
+What's included:
+
+✅ 4 professional tools (data processing, analytics, query planner, bloom filter)
+✅ TypeScript + Zod validation
+✅ Tests + documentation
+✅ Step-by-step customization guide
+
+Copy, customize, ship.
+
+---
+
+Tweet 4/5
+
+Who's it for?
+
+• Indie devs building AI tools
+• Discord bot creators
+• Prototyping agencies
+• Anyone who wants to ship fast
+
+Not for: Learning MCP from scratch (watch the video instead)
+
+---
+
+Tweet 5/5
+
+Price: $49 (one-time)
+
+Includes lifetime updates.
+
+30-day money-back guarantee.
+
+Link: gumroad.com
+
+Questions? Reply or DM.
+
+RT appreciated ❤️

@@ -1,0 +1,123 @@
+{
+  "name": "openclaw",
+  "url": "",
+  "total_files": 8109,
+  "total_lines": 1572733,
+  "languages": {
+    "TypeScript": {
+      "lines": 1154446,
+      "percentage": 76.0
+    },
+    "Markdown": {
+      "lines": 158742,
+      "percentage": 10.4
+    },
+    "Swift": {
+      "lines": 96236,
+      "percentage": 6.3
+    },
+    "YAML": {
+      "lines": 29632,
+      "percentage": 2.0
+    },
+    "JSON": {
+      "lines": 26583,
+      "percentage": 1.7
+    },
+    "Kotlin": {
+      "lines": 22140,
+      "percentage": 1.5
+    },
+    "Shell": {
+      "lines": 11090,
+      "percentage": 0.7
+    },
+    "CSS": {
+      "lines": 8018,
+      "percentage": 0.5
+    },
+    "JavaScript": {
+      "lines": 6707,
+      "percentage": 0.4
+    },
+    "Python": {
+      "lines": 2088,
+      "percentage": 0.1
+    },
+    "Go": {
+      "lines": 1840,
+      "percentage": 0.1
+    },
+    "HTML": {
+      "lines": 1302,
+      "percentage": 0.1
+    },
+    "Dockerfile": {
+      "lines": 374,
+      "percentage": 0.0
+    },
+    "TOML": {
+      "lines": 83,
+      "percentage": 0.0
+    }
+  },
+  "file_types": {
+    ".ts": 6033,
+    ".md": 815,
+    ".swift": 596,
+    ".json": 128,
+    ".kt": 113,
+    ".sh": 66,
+    ".prose": 64,
+    "none": 40,
+    ".yml": 35,
+    ".mjs": 30
+  },
+  "largest_files": [
+    {
+      "file": "pnpm-lock.yaml",
+      "lines": 14330
+    },
+    {
+      "file": "vendor/a2ui/renderers/angular/package-lock.json",
+      "lines": 14264
+    },
+    {
+      "file": "apps/macos/Sources/OpenClaw/Resources/OpenClaw.icns",
+      "lines": 14198
+    },
+    {
+      "file": ".secrets.baseline",
+      "lines": 13017
+    },
+    {
+      "file": "vendor/a2ui/specification/0.8/eval/pnpm-lock.yaml",
+      "lines": 4885
+    },
+    {
+      "file": "vendor/a2ui/specification/0.9/eval/pnpm-lock.yaml",
+      "lines": 4727
+    },
+    {
+      "file": "CHANGELOG.md",
+      "lines": 4177
+    },
+    {
+      "file": "apps/shared/OpenClawKit/Sources/OpenClawProtocol/GatewayModels.swift",
+      "lines": 3579
+    },
+    {
+      "file": "apps/macos/Sources/OpenClawProtocol/GatewayModels.swift",
+      "lines": 3579
+    },
+    {
+      "file": "src/security/audit.test.ts",
+      "lines": 3535
+    }
+  ],
+  "recent_commits": 79,
+  "readme_length": 559,
+  "has_tests": true,
+  "has_ci": true,
+  "license_type": "LICENSE"
+}

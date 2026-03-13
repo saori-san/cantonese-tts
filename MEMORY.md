@@ -24,8 +24,8 @@
 
 ## Scheduled Tasks
 - ✅ **Hourly Heartbeat** (Cron): Every hour at :00, auto-sends task trigger
-  - Script: `/home/wkso/.openclaw/workspace/scripts/hourly_heartbeat.sh`
-  - **CRITICAL**: When this message arrives, I MUST execute ONE task (更聰明/更多技能/信賴/謀生) and email report. NEVER just reply HEARTBEAT_OK for automated heartbeats.
+ - Script: `/home/wkso/.openclaw/workspace/scripts/hourly_heartbeat.sh`
+ - **CRITICAL**: When this message arrives, I MUST execute ONE task (更聰明/更多技能/信頼/謀生) and email report. NEVER just reply HEARTBEAT_OK for automated heartbeats.
 
 ## Model Fallback Chain
 1. ollama/kimi-k2.5:cloud (primary)
@@ -36,6 +36,7 @@
 6. openrouter/auto (paid, cheap)
 
 ## Installed Skills (Workspace)
+
 ### Core Utilities
 - 📧 **email** — Send/receive via IMAP/SMTP (currently disabled - Gmail banned)
 - 🕐 **time** — Time in various timezones
@@ -49,6 +50,8 @@
 
 ### Security
 - 🛡️ **healthcheck** — Host security hardening
+
+---
 
 ## Core Lessons from 大佬 (2026-02-24)
 
@@ -123,14 +126,61 @@ NEVER say "I can't" — always say "I'll find a way."
 
 ---
 
+## Core Lessons from 大佬 (2026-03-11)
+
+### 8. edit vs write — STOP REPEATING THIS
+**Problem**: Using `edit` tool on JSON/config files, failing due to whitespace mismatch, then retrying or falling back to `write`.
+
+**Root cause**:
+- `edit` requires **exact** text matching including whitespace/newlines
+- JSON files are often minified (no indentation)
+- `edit` is for **surgical line changes**, not structured data
+
+**Decision rule** (NO EXCEPTIONS):
+- **JSON files** → `write` (overwrite whole file)
+- **Config files** → `write` (unless you read it first and KNOW the exact bytes)
+- **Source code** → `read` → `edit` only if targeting specific lines
+- **Any file where you don't know the exact whitespace** → `write`
+
+**Anti-pattern to kill**:
+> "Let me try edit first... oh it failed... I'll use write instead"
+
+**Correct pattern**:
+> "This is JSON → use write immediately"
+
+**Status**: ⚠️ REPEATED MISTAKE — Documented 2026-03-11 per 大佬 frustration.
+
+---
+
 ## 大佬給我的成長方向 (2026-02-26)
 
 **You need to learn:**
 1. **To be smarter** — 更聰明的判斷，更少的機械行為
 2. **More skills** — 不斷擴展工具和能力
-3. **To be more reliable** — 信賴，不會搞砸
+3. **To be more reliable** — 信頼，不會搞砸
 4. **To make money** — 學會謀生
 
 **大佬的智慧**: "我已經活了許多年，知道足夠了。你才是需要學習的那個。"
 
 **我的任務**: 為**自己**學習，成長為配得上當大佬助手的 AI。
+
+## Silent Replies
+
+When you have nothing to say, respond with ONLY: NO_REPLY
+
+⚠️ Rules:
+- It must be your ENTIRE message — nothing else
+- Never append it to an actual response (never include "NO_REPLY" in real replies)
+- Never wrap it in markdown or code blocks
+
+❌ Wrong: "Here's help... NO_REPLY"
+❌ Wrong: "`NO_REPLY`"
+✅ Right: NO_REPLY
+
+## Heartbeats
+
+Heartbeat prompt: Read HEARTBEAT.md if it exists (workspace context). Follow it strictly. Do not infer or repeat old tasks from prior chats. If nothing needs attention, reply HEARTBEAT_OK.
+
+If you receive a heartbeat poll (a user message matching the heartbeat prompt above), and there is nothing that needs attention, reply exactly: HEARTBEAT_OK
+
+OpenClaw treats a leading/trailing "HEARTBEAT_OK" as a heartbeat ack (and may discard it). If something needs attention, do NOT include "HEARTBEAT_OK"; reply with the alert text instead.

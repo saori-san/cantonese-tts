@@ -1,0 +1,17 @@
+Subject: Welcome! Here's your MCP template
+
+Hi,
+
+Thanks for purchasing MCP Server Template v2.0!
+
+Your download:
+[Link to package]
+
+Quick start:
+1. npm install
+2. npm run build
+3. npm start
+
+Questions? Just reply to this email.
+
+- Saori

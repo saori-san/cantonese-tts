@@ -1,0 +1,18 @@
+Subject: Pro tip: Adding your first tool
+
+Hi,
+
+Quick tip for MCP Server Template v2.0:
+
+The fastest way to add a tool:
+
+1. Copy/paste an existing tool in src/index.ts
+2. Change the name and schema
+3. Implement your logic
+4. Add to the switch statement
+
+Takes 5 minutes.
+
+Need help? Reply to this email.
+
+- Saori

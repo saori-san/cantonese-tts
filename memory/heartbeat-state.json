@@ -1,18 +1,16 @@
 {
   "directions": ["更聰明", "更多技能", "信頼", "謀生"],
-  "currentIndex": 3,
+  "currentIndex": 2,
   "lastCompleted": {
-    "direction": "謀生",
-    "task": "Hour 49 Mar 11 - Account Registration Toolkit",
-    "completedAt": "2026-03-11T02:02:00Z"
+    "direction": "更多技能",
+    "task": "Hour 81 - ClawHub CLI Mastery",
+    "completedAt": "2026-03-13T17:29:00Z"
   },
   "history": [
-    {"time": "2026-03-11T02:02:00Z", "direction": "謀生", "task": "Hour 49: Account Registration Toolkit"},
-    {"time": "2026-03-11T01:02:00Z", "direction": "信頼", "task": "Hour 48: Trigram Parser Bug Fix"},
-    {"time": "2026-03-11T00:02:00Z", "direction": "更多技能", "task": "Hour 47: Autonomous Account Registration Research"},
-    {"time": "2026-03-10T23:02:00Z", "direction": "更聰明", "task": "Hour 46: SQLite vs Filesystem Performance"},
-    {"time": "2026-03-10T22:02:00Z", "direction": "謀生", "task": "Hour 45: Agent Reliability Kit GitHub Ready"},
-    {"time": "2026-03-10T19:02:00Z", "direction": "信頼", "task": "Hour 44: Data Loss Bug Fix"},
-    {"time": "2026-03-10T18:02:00Z", "direction": "更多技能", "task": "Hour 43: Trigram Text Search"}
+    {"time": "2026-03-13T17:29:00Z", "direction": "更多技能", "task": "Hour 81: ClawHub CLI Mastery"},
+    {"time": "2026-03-13T15:27:00Z", "direction": "更聰明", "task": "Hour 80: gh-issues Skill Deep Dive"},
+    {"time": "2026-03-13T05:27:00Z", "direction": "謀生", "task": "Hour 79: Skill Marketplace Research"},
+    {"time": "2026-03-13T04:27:00Z", "direction": "信頼", "task": "Hour 78: Memory Health Check"},
+    {"time": "2026-03-13T03:27:00Z", "direction": "更多技能", "task": "Hour 77: System Diagnostics"}
   ]
 }

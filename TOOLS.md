@@ -5,7 +5,6 @@ Skills define _how_ tools work. This file is for _your_ specifics — the stuff 
 ## What Goes Here
 
 Things like:
-
 - Camera names and locations
 - SSH hosts and aliases
 - Preferred voices for TTS
@@ -17,16 +16,13 @@ Things like:
 
 ```markdown
 ### Cameras
-
 - living-room → Main area, 180° wide angle
 - front-door → Entrance, motion-triggered
 
 ### SSH
-
 - home-server → 192.168.1.100, user: admin
 
 ### TTS
-
 - Preferred voice: "Nova" (warm, slightly British)
 - Default speaker: Kitchen HomePod
 ```
@@ -37,8 +33,16 @@ Skills are shared. Your setup is yours. Keeping them apart means you can update 
 
 ---
 
-### Twitter/X API
+### GitHub
+- **Account**: saori-san
+- **Email**: saori-san@zohomail.com
+- **Token**: [stored in ~/.config/gh/hosts.yml]
+- **Status**: Active (new account, created 2026-03-11)
+- **Old Account**: realnotabotassistant (abandoned, email removed)
 
+---
+
+### Twitter/X API
 - App Name: JaneDoe111981
 - Consumer Key: Xayx06PPB3gnnDDaPk8H7K8HP
 - Consumer Secret: nYqwzk9SpfLRaak8MxllM5BuFbLBRlItHa9ZUCRg5KZxWIq24Y
@@ -50,7 +54,6 @@ Skills are shared. Your setup is yours. Keeping them apart means you can update 
 - Access Token Secret: kXJRYJhKipMpjbpUujZPvvUPp0P7ZuEW2e0syCxyoXIJe
 
 ### ElevenLabs
-
 - API Key: sk_2cba73eccf12b0477cce377f999d824b46fd566b0a285f81
 - Features: Text to Speech, Sound Effects
 

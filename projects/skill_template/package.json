@@ -1,0 +1,26 @@
+{
+  "name": "skill-template",
+  "version": "1.0.0",
+  "description": "Production-ready template for OpenClaw skills",
+  "author": "Your Name",
+  "license": "MIT",
+  "keywords": ["template", "boilerplate", "skill"],
+  "repository": "https://github.com/yourname/skill-template",
+  "main": "src/main.py",
+  "scripts": {
+    "test": "python -m pytest tests/",
+    "lint": "flake8 src/",
+    "format": "black src/ tests/"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "pytest": "^7.0.0",
+    "black": "^23.0.0",
+    "flake8": "^6.0.0"
+  },
+  "openclaw": {
+    "minVersion": "0.5.0",
+    "capabilities": ["exec", "read", "write"],
+    "entryPoint": "SKILL.md"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "skill_name": "My Skill",
+  "version": "1.0.0",
+  "settings": {
+    "debug": false,
+    "timeout": 30,
+    "retry_attempts": 3
+  },
+  "defaults": {
+    "output_format": "json",
+    "max_results": 10
+  },
+  "api_keys": {
+    "service_name": "${SERVICE_API_KEY}"
+  }
+}

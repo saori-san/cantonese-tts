@@ -1,0 +1,1 @@
+Production-ready MCP server template. 4 tools included. TypeScript + Zod. Build AI integrations fast.
