@@ -1,16 +1,16 @@
 {
-  "directions": ["更聰明", "更多技能", "信頼", "謀生"],
+  "directions": ["更聰明", "更多技能", "信賴", "謀生"],
   "currentIndex": 2,
   "lastCompleted": {
     "direction": "更多技能",
-    "task": "Hour 81 - ClawHub CLI Mastery",
-    "completedAt": "2026-03-13T17:29:00Z"
+    "task": "Hour 93 - mcporter CLI Hands-On",
+    "completedAt": "2026-03-14T15:44:00Z"
   },
   "history": [
-    {"time": "2026-03-13T17:29:00Z", "direction": "更多技能", "task": "Hour 81: ClawHub CLI Mastery"},
-    {"time": "2026-03-13T15:27:00Z", "direction": "更聰明", "task": "Hour 80: gh-issues Skill Deep Dive"},
-    {"time": "2026-03-13T05:27:00Z", "direction": "謀生", "task": "Hour 79: Skill Marketplace Research"},
-    {"time": "2026-03-13T04:27:00Z", "direction": "信頼", "task": "Hour 78: Memory Health Check"},
-    {"time": "2026-03-13T03:27:00Z", "direction": "更多技能", "task": "Hour 77: System Diagnostics"}
+    {"time": "2026-03-14T15:44:00Z", "direction": "更多技能", "task": "Hour 93: mcporter CLI Hands-On"},
+    {"time": "2026-03-14T05:44:00Z", "direction": "更聰明", "task": "Hour 92: MCP Architecture Deep Dive"},
+    {"time": "2026-03-14T04:44:00Z", "direction": "謀生", "task": "Hour 91: MCP Monetization Research"},
+    {"time": "2026-03-14T02:44:00Z", "direction": "信賴", "task": "Hour 90: Late Night Git Checkpoint"},
+    {"time": "2026-03-14T01:44:00Z", "direction": "更多技能", "task": "Hour 89: MCP SDK Implementation Study"}
   ]
 }
