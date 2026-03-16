@@ -2,7 +2,16 @@
   "mcpServers": {
     "fetch": {
       "command": "uvx",
-      "args": ["mcp-server-fetch"]
+      "args": [
+        "mcp-server-fetch"
+      ]
+    },
+    "filesystem": {
+      "command": "npx -y @modelcontextprotocol/server-filesystem /home/wkso/.openclaw/workspace"
+    },
+    "sqlite": {
+      "command": "npx -y @modelcontextprotocol/server-sqlite --db-path /home/wkso/.openclaw/data/main.db"
     }
-  }
+  },
+  "imports": []
 }

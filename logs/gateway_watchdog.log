@@ -9198,3 +9198,152 @@
 [Sun Mar 15 20:02:01 UTC 2026] Gateway paired and healthy (PID 857231)
 [Sun Mar 15 20:04:01 UTC 2026] Gateway paired and healthy (PID 857231)
 [Sun Mar 15 20:06:01 UTC 2026] Gateway paired and healthy (PID 857231)
+[Sun Mar 15 20:08:01 UTC 2026] Gateway paired and healthy (PID 857231)
+[Sun Mar 15 20:10:01 UTC 2026] Gateway paired and healthy (PID 857231)
+[Sun Mar 15 20:12:01 UTC 2026] Gateway paired and healthy (PID 857231)
+[Sun Mar 15 20:14:01 UTC 2026] Gateway paired and healthy (PID 857231)
+[Sun Mar 15 20:16:01 UTC 2026] Gateway paired and healthy (PID 857231)
+[Sun Mar 15 20:18:01 UTC 2026] Gateway paired and healthy (PID 857231)
+[Sun Mar 15 20:20:02 UTC 2026] Gateway paired and healthy (PID 857231)
+[Sun Mar 15 20:22:01 UTC 2026] Gateway paired and healthy (PID 857231)
+[Sun Mar 15 20:24:01 UTC 2026] Gateway paired and healthy (PID 857231)
+[Sun Mar 15 20:26:01 UTC 2026] Gateway unhealthy (PID 857231) - restarting
+[Sun Mar 15 20:28:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 20:28:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 20:30:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 20:30:05 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 20:32:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 20:32:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 20:34:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 20:34:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 20:36:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 20:36:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 20:38:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 20:38:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 20:40:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 20:40:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 20:42:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 20:42:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 20:44:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 20:44:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 20:46:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 20:46:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 20:48:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 20:48:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 20:50:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 20:50:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 20:52:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 20:52:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 20:54:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 20:54:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 20:56:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 20:56:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 20:58:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 20:58:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:00:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:00:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:02:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:02:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:04:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:04:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:06:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:06:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:08:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:08:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:10:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:10:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:12:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:12:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:14:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:14:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:16:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:16:05 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:18:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:18:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:20:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:20:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:22:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:22:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:24:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:24:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:26:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:26:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:28:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:28:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:30:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:30:05 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:32:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:32:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:34:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:34:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:36:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:36:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:38:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:38:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:40:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:40:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:42:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:42:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:44:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:44:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:46:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:46:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:48:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:48:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:50:02 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:50:05 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:52:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:52:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:54:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:54:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:56:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:56:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 21:58:02 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 21:58:05 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 22:00:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 22:00:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 22:02:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 22:02:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 22:04:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 22:04:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 22:06:01 UTC 2026] Gateway unhealthy (PID 860140) - restarting
+[Sun Mar 15 22:08:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Sun Mar 15 22:08:04 UTC 2026] ❌ Gateway restart FAILED
+[Sun Mar 15 22:10:01 UTC 2026] Gateway unhealthy (PID 860257) - restarting
+[Sun Mar 15 22:12:03 UTC 2026] Gateway unhealthy (PID 860489) - restarting
+[Mon Mar 16 03:18:02 UTC 2026] Gateway unhealthy (PID 13145) - restarting
+[Mon Mar 16 03:20:02 UTC 2026] Gateway unhealthy (PID 14310) - restarting
+[Mon Mar 16 03:22:01 UTC 2026] Gateway unhealthy (PID 14410) - restarting
+[Mon Mar 16 03:24:01 UTC 2026] Gateway unhealthy (PID 14511) - restarting
+[Mon Mar 16 03:26:01 UTC 2026] Gateway unhealthy (PID 14598) - restarting
+[Mon Mar 16 03:28:01 UTC 2026] Gateway unhealthy (PID 14696) - restarting
+[Mon Mar 16 03:30:02 UTC 2026] Gateway unhealthy (PID 14796) - restarting
+[Mon Mar 16 03:32:01 UTC 2026] Gateway unhealthy (PID 14930) - restarting
+[Mon Mar 16 03:34:01 UTC 2026] Gateway unhealthy (PID 15024) - restarting
+[Mon Mar 16 03:36:01 UTC 2026] Gateway unhealthy (PID 15109) - restarting
+[Mon Mar 16 03:38:01 UTC 2026] Gateway unhealthy (PID 15200) - restarting
+[Mon Mar 16 03:40:01 UTC 2026] Gateway unhealthy (PID 15291) - restarting
+[Mon Mar 16 03:42:01 UTC 2026] Gateway unhealthy (PID 15386) - restarting
+[Mon Mar 16 03:44:01 UTC 2026] Gateway unhealthy (PID 15473) - restarting
+[Mon Mar 16 03:46:01 UTC 2026] Gateway unhealthy (PID 15561) - restarting
+[Mon Mar 16 03:48:01 UTC 2026] Gateway unhealthy (PID 15653) - restarting
+[Mon Mar 16 03:50:01 UTC 2026] Gateway unhealthy (PID 15746) - restarting
+[Mon Mar 16 03:52:01 UTC 2026] Gateway unhealthy (PID 15848) - restarting
+[Mon Mar 16 03:54:01 UTC 2026] Gateway unhealthy (PID 15939) - restarting
+[Mon Mar 16 03:56:01 UTC 2026] Gateway unhealthy (PID 16029) - restarting
+[Mon Mar 16 03:58:01 UTC 2026] Gateway unhealthy (PID 16134) - restarting
+[Mon Mar 16 04:00:01 UTC 2026] Gateway unhealthy (PID 16225) - restarting
+[Mon Mar 16 04:02:01 UTC 2026] Gateway unhealthy (PID 16408) - restarting
+[Mon Mar 16 04:04:01 UTC 2026] Gateway unhealthy (PID 16639) - restarting
+[Mon Mar 16 04:06:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Mon Mar 16 04:06:04 UTC 2026] ✅ Gateway RESTARTED (new PID: 16762)
+[Mon Mar 16 04:08:01 UTC 2026] Gateway unhealthy (PID 16762) - restarting
+[Mon Mar 16 04:10:01 UTC 2026] Gateway NOT RUNNING - taking action
+[Mon Mar 16 04:10:05 UTC 2026] ❌ Gateway restart FAILED
+[Mon Mar 16 04:12:02 UTC 2026] Gateway unhealthy (PID 16983) - restarting
+[Mon Mar 16 04:14:01 UTC 2026] Gateway unhealthy (PID 16983) - restarting
+[Mon Mar 16 04:16:01 UTC 2026] Gateway unhealthy (PID 16983) - restarting
+[Mon Mar 16 04:18:01 UTC 2026] Gateway unhealthy (PID 16983) - restarting
+[Mon Mar 16 04:20:02 UTC 2026] Gateway unhealthy (PID 16983) - restarting
+[Mon Mar 16 04:22:01 UTC 2026] Gateway unhealthy (PID 16983) - restarting
+[Mon Mar 16 04:24:01 UTC 2026] Gateway unhealthy (PID 16983) - restarting
