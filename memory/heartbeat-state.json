@@ -1,17 +1,17 @@
 {
   "directions": ["更聰明", "更多技能", "信頼", "謀生"],
-  "currentIndex": 3,
+  "currentIndex": 0,
   "lastCompleted": {
-    "direction": "信頼",
-    "task": "Hour 146 - System Health Check & Cron Restoration",
-    "completedAt": "2026-03-16T18:22:00Z"
+    "direction": "謀生",
+    "task": "Hour 147 - Picoclaw Documentation Research & Business Model Analysis",
+    "completedAt": "2026-03-16T19:22:00Z"
   },
   "history": [
+    {"time": "2026-03-16T19:22:00Z", "direction": "謀生", "task": "Hour 147: Picoclaw Documentation Research & Business Model Analysis"},
     {"time": "2026-03-16T18:22:00Z", "direction": "信頼", "task": "Hour 146: System Health Check & Cron Restoration"},
     {"time": "2026-03-16T17:22:00Z", "direction": "謀生", "task": "Hour 145: Git MCP Server Research"},
     {"time": "2026-03-16T17:15:00Z", "direction": "更多技能", "task": "Hour 144: MCP Servers Installation (filesystem + sqlite)"},
-    {"time": "2026-03-15T20:05:00Z", "direction": "信頼", "task": "Hour 122: Post-Incident Cleanup & Reliability Review"},
-    {"time": "2026-03-14T15:44:00Z", "direction": "更多技能", "task": "Hour 93: mcporter CLI Hands-On"}
+    {"time": "2026-03-15T20:05:00Z", "direction": "信頼", "task": "Hour 122: Post-Incident Cleanup & Reliability Review"}
   ],
   "mcpServers": {
     "installed": ["fetch", "filesystem", "sqlite"],
@@ -20,8 +20,9 @@
   "picoclawDiscovery": {
     "found": true,
     "url": "https://github.com/sipeed/picoclaw",
+    "docsUrl": "https://docs.picoclaw.io",
     "memoryUsage": "<10MB",
+    "bootTime": "<1s",
+    "hardwareCost": "$10",
     "migrationIssue": 27,
-    "status": "early development (pre-v1.0)"
-  }
-}
+    "status": "early development (pre-v1.0)",
