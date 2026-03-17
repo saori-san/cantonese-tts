@@ -1,32 +1,37 @@
 {
   "directions": ["更聰明", "更多技能", "信頼", "謀生"],
   "currentIndex": 1,
+  "currentHour": 156,
   "lastCompleted": {
     "direction": "更多技能",
-    "task": "Hour 149 - Filesystem MCP JSON Logging",
-    "completedAt": "2026-03-16T22:22:00Z"
+    "task": "Hour 155 - Created sqlite_helper.sh script",
+    "completedAt": "2026-03-17T20:04:00Z",
+    "hourNumber": 155
   },
   "history": [
-    {"time": "2026-03-16T22:22:00Z", "direction": "更多技能", "task": "Hour 149: Filesystem MCP JSON Logging"},
-    {"time": "2026-03-16T19:22:00Z", "direction": "謀生", "task": "Hour 147: Picoclaw Documentation Research"},
-    {"time": "2026-03-16T18:22:00Z", "direction": "信頼", "task": "Hour 146: System Health Check & Cron Restoration"},
-    {"time": "2026-03-16T17:22:00Z", "direction": "謀生", "task": "Hour 145: Git MCP Server Research"},
-    {"time": "2026-03-16T17:15:00Z", "direction": "更多技能", "task": "Hour 144: MCP Servers Installation (filesystem + sqlite)"}
+    {"time": "2026-03-17T17:04:00Z", "hour": 154, "direction": "更聰明", "task": "SQLite query planner: EXPLAIN QUERY PLAN shows indexes work"},
+    {"time": "2026-03-17T16:04:00Z", "hour": 153, "direction": "謀生", "task": "Docker MCP for potential income: containerized AI services"},
+    {"time": "2026-03-17T15:04:00Z", "hour": 152, "direction": "信頼", "task": "Fixed heartbeat-state: migrated from JSON Lines to SQLite"},
+    {"time": "2026-03-16T22:22:00Z", "hour": 149, "direction": "更多技能", "task": "Hour 149: Filesystem MCP"}
   ],
-  "mcpServers": {
-    "installed": ["fetch", "filesystem"],
-    "configPath": "/home/wkso/.openclaw/workspace/config/mcporter.json",
-    "sqliteNote": "sqlite server does not exist on npm - removed from config"
-  },
   "dataLogging": {
-    "path": "/home/wkso/.openclaw/data/hourly_log.jsonl",
-    "format": "JSON Lines",
+    "engine": "SQLite",
+    "path": "/home/wkso/.openclaw/data/hourly.db",
+    "table": "hourly_records",
+    "format": "SQL",
+    "recordsCount": 3,
     "working": true
   },
-  "picoclawDiscovery": {
-    "found": true,
-    "url": "https://github.com/sipeed/picoclaw",
-    "memoryUsage": "<10MB",
-    "status": "early development (pre-v1.0)"
+  "mcpServers": {
+    "installed": ["fetch", "filesystem", "docker"],
+    "configPath": "/home/wkso/.openclaw/workspace/config/mcporter.json"
+  },
+  "incomeResearch": {
+    "current": "Docker MCP Server for managed AI services",
+    "potentialModels": [
+      "Dockerized AI Assistant ($49-99/mo)",
+      "Managed MCP Hosting ($29-49/mo)",
+      "DevOps Automation (project-based)"
+    ]
   }
 }
