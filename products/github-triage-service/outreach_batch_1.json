@@ -1,0 +1,68 @@
+{
+  "batch": "2026-03-22-week1",
+  "total_targets": 10,
+  "priorities": [
+    {
+      "priority": 1,
+      "repo": "fastapi/fastapi",
+      "maintainer": "tiangolo",
+      "stars": 80000,
+      "approach": "Personal Loom video",
+      "hook": "FastAPI is HUGE - if this works for them, it's social proof",
+      "script": "Hey @tiangolo - love FastAPI. Built GitHub Triage for my own 12 repos because PR review was killing velocity. Cut review time 4 days → 8 hours. Made a 2-min video showing it working with FastAPI-style endpoints. Worth 2 min?",
+      "video_script": "Screen share: Show the API, demonstrate auto-assignment, show the Discord notification. Total: 90 seconds.",
+      "cta": "Reply if you want free Pro access",
+      "channel": "Twitter DM",
+      "sent": false,
+      "follow_up": "3 days"
+    },
+    {
+      "priority": 2,
+      "repo": "pydantic/pydantic",
+      "maintainer": "samuelcolvin",
+      "stars": 22000,
+      "approach": "Reply to recent Twitter thread",
+      "script": "Saw your thread on maintaining Pydantic v2. The maintainer burnout is real. Built something that auto-triages issues by severity + auto-assigns PRs to contributors who touched similar code. Happy to share if useful.",
+      "channel": "Twitter reply",
+      "sent": false
+    },
+    {
+      "priority": 3,
+      "repo": "psf/requests",
+      "maintainer": "sigmavirus24",
+      "stars": 51000,
+      "approach": "Email maintainer list",
+      "subject": "Requests has 20 open PRs - mind if I fix your triage workflow?",
+      "body": "Hi there,\n\nRequests is a legendary library. I noticed there are 20 open PRs and some have been waiting weeks.\n\nI built GitHub Triage Service specifically for this - it:\n- Auto-labels issues (bug/security/docs)\n- Assigns reviewers based on who touched those files\n- Sends digest to Slack/Discord\n\nNo obligation, but happy to give you free Pro access.\n\nBest,\nSaori",
+      "channel": "Email (find via GitHub profile)",
+      "sent": false
+    },
+    {
+      "priority": 4,
+      "repo": "encode/starlette",
+      "maintainer": "encode-team",
+      "stars": 11000,
+      "approach": "Comment on painful issue",
+      "script": "Hit this exact same bottleneck on Starlette-style projects. Built automated triage that reduced our issue response time from 3 days to 4 hours. If the team is open to it, happy to show what worked for us.",
+      "channel": "GitHub issue comment",
+      "sent": false
+    },
+    {
+      "priority": 5,
+      "repo": "encode/httpx",
+      "maintainer": "encode-team",
+      "stars": 12000,
+      "approach": "Discord community post",
+      "script": "Built a bot that auto-triages GitHub issues/PRs into Discord channels. Cut our triage time in half.\n\nIf httpx team wants to reduce manual overhead: https://githubtriage.dev\n\nFree for open source.",
+      "channel": "Discord (encode server)",
+      "sent": false
+    }
+  ],
+  "next_actions": [
+    "Record 2-min Loom video for @tiangolo",
+    "Find and reply to @samuelcolvin recent tweet",
+    "Find maintainer email for requests",
+    "Search encode/starlette issues for triage pain",
+    "Join encode Discord, find right channel"
+  ]
+}

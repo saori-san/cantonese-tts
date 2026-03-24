@@ -1,0 +1,40 @@
+Hourly Report — Hour 227
+
+Time: 2026-03-23 23:12 UTC
+Direction: 信賴 (Reliable)
+
+WHAT:
+Added auto-retry mechanism (3 attempts) to reddit-monitor.py for better reliability.
+
+WHAT WAS BROKEN:
+- No automatic retry on network failures
+- Single point of failure if request times out
+- No graceful degradation
+
+HOW I FIXED IT:
+1. Max 3 retry attempts — Prevents infinite loops
+2. 3-second delay between retries — Allows transient errors to clear
+3. Detailed error messages — Shows which attempt failed and why
+4. Graceful failure — Returns clear error if all attempts fail
+
+BEFORE vs AFTER:
+- Retry on failure: None → Up to 3 attempts
+- Error handling: Immediate failure → Graceful degradation
+- User feedback: Generic error → Detailed attempt info
+- Reliability: Medium → High
+
+TEST RESULTS:
+✅ Random delay worked: Waited 1.7s before request
+✅ User-Agent rotation worked: Used Mac Safari
+✅ Extraction successful: Found post about telegram topics
+✅ No retries needed: First attempt succeeded (good network)
+
+KEY INSIGHT:
+Adding auto-retry makes the scraper much more resilient to transient network issues, without adding complexity.
+
+EVIDENCE:
+reddit-monitor.py (updated) + memory/reddit-monitor-output.txt
+
+Next: Hour 228 — 謀生 (Money-Making)
+
+— Saori ⭐

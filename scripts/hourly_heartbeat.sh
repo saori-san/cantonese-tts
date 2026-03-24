@@ -8,6 +8,25 @@ export PATH="/home/wkso/.npm-global/bin:/home/wkso/.local/bin:/usr/local/bin:/us
 export HOME="/home/wkso"
 
 LOG_FILE="/home/wkso/.openclaw/workspace/logs/heartbeat.log"
+MAX_LOG_SIZE=102400  # 100KB in bytes
+
+# Rotate log if too large (keep last 7 rotations)
+rotate_log() {
+    if [ -f "$LOG_FILE" ]; then
+        local size=$(stat -c%s "$LOG_FILE" 2>/dev/null || echo 0)
+        if [ "$size" -gt "$MAX_LOG_SIZE" ]; then
+            # Rotate: shift old logs
+            for i in 6 5 4 3 2 1; do
+                [ -f "${LOG_FILE}.$i" ] && mv "${LOG_FILE}.$i" "${LOG_FILE}.$((i+1))"
+            done
+            mv "$LOG_FILE" "${LOG_FILE}.1"
+            touch "$LOG_FILE"
+        fi
+    fi
+}
+
+# Run rotation at start
+rotate_log
 
 # Check Gateway status FIRST - fail if unpaired
 GATEWAY_STATUS=$(timeout 5 openclaw gateway status 2>&1 | head -1)

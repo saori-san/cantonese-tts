@@ -207,4 +207,4 @@ class CommunityPulseIntegrationTest:
         
         stats = await get_user_stats(user_id)
         stats2 = await get_user_stats(user_id)  # From cache
-        assert stats == stats2, "Cache
+        assert stats == stats2, "Cache should return same stats"

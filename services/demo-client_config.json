@@ -1,0 +1,18 @@
+{
+  "client_name": "demo-client",
+  "tier": "starter",
+  "repos": [
+    "openclaw/openclaw"
+  ],
+  "created_at": "2026-03-20T00:03:45.442655",
+  "schedule": {
+    "issue_triage": "daily",
+    "pr_triage": "daily",
+    "batch_report": "weekly"
+  },
+  "output_dir": "/home/wkso/.openclaw/workspace/services/reports/demo-client",
+  "notifications": {
+    "email": null,
+    "slack": null
+  }
+}

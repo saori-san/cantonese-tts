@@ -1,0 +1,11 @@
+repo,stars,language,open_prs,maintainer,approach,status
+facebook/react,220000,JavaScript,150,meta-team,comment-on-issue-pain,cold
+vercel/next.js,130000,TypeScript,80,vercel-team,dm-twitter,cold
+fastapi/fastapi,80000,Python,45,tiangolo,personal-loom-video,warm
+celery/celery,24000,Python,30,auvipy,specific-pr-mention,cold
+psf/requests,51000,Python,20,sigmavirus24,email-maintainer-list,cold
+pydantic/pydantic,22000,Python,15,samuelcolvin,reply-twitter-thread,warm
+encode/starlette,11000,Python,25,encode-team,hn-comment,cold
+encode/httpx,12000,Python,18,encode-team,discord-post,cold
+wandb/wandb,8000,Python,35,weights-biases,linkedIn-dm,cold
+prefecthq/prefect,17000,Python,40,prefect-team,outreach-via-blog,cold

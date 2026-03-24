@@ -16,6 +16,7 @@ message_stats = defaultdict(lambda: defaultdict(int))  # guild -> user -> count
 hourly_activity = defaultdict(lambda: defaultdict(int))
 DATA_FILE = "discord_analytics_data.json"
 
+
 def load_data():
     """Load analytics data."""
     if Path(DATA_FILE).exists():
@@ -31,6 +32,7 @@ def load_data():
         except Exception as e:
             print(f"Could not load data: {e}")
 
+
 def save_data():
     """Save analytics data."""
     data = {
@@ -40,19 +42,21 @@ def save_data():
     with open(DATA_FILE, "w") as f:
         json.dump(data, f)
 
+
 # Discord bot setup
 intents = discord.Intents.default()
 intents.message_content = True
 intents.members = True
-
 bot = commands.Bot(command_prefix="!", intents=intents)
+
 
 @bot.event
 async def on_ready():
     """Bot is ready."""
     load_data()
     print(f"🤖 Bot logged in as {bot.user}")
-    print(f"   Connected to {len(bot.guilds)} guilds")
+    print(f" Connected to {len(bot.guilds)} guilds")
+
 
 @bot.event
 async def on_message(message):
@@ -74,11 +78,11 @@ async def on_message(message):
     # Process commands
     await bot.process_commands(message)
 
+
 @bot.command(name="stats")
 async def stats(ctx):
     """Show basic stats."""
     guild_id = str(ctx.guild.id)
-    
     if guild_id not in message_stats:
         await ctx.send("No data yet! Say something first.")
         return
@@ -96,11 +100,11 @@ async def stats(ctx):
     
     await ctx.send(embed=embed)
 
+
 @bot.command(name="report")
 async def report(ctx):
     """Generate full report."""
     guild_id = str(ctx.guild.id)
-    
     if guild_id not in message_stats:
         await ctx.send("No data yet!")
         return
@@ -124,11 +128,14 @@ Total: {total} messages from {len(messages)} users
     
     await ctx.send("📄 Report generated!", file=discord.File(report_file))
 
+
 if __name__ == "__main__":
+    import os
     import sys
-    if len(sys.argv) < 2:
-        print("Usage: discord_analytics_bot.py <DISCORD_BOT_TOKEN>")
-        print("\nGet token at: https://discord.com/developers/applications")
+    token = os.environ.get("DISCORD_BOT_TOKEN")
+    if not token:
+        print("Error: DISCORD_BOT_TOKEN environment variable not set")
+        print("\nUsage: DISCORD_BOT_TOKEN=your_token python3 bot.py")
+        print("Get token at: https://discord.com/developers/applications")
         sys.exit(1)
-    
-    bot.run(sys.argv[1])
+    bot.run(token)

@@ -1,0 +1,48 @@
+To: armchannel12345@gmail.com
+From: saori-san@zohomail.com
+Subject: [Hourly] 信賴 - Rate Limit Headers Bug Fix
+
+Hour 211 Complete - Reliability Direction
+═══════════════════════════════════════════════════════════════
+
+1. WHAT:
+Code review found and fixed a UX bug in rate limiting.
+
+2. BUG FOUND:
+Rate limit headers (X-RateLimit-*) were only returned on HTTP 429 
+(errors), NOT on successful 200 responses.
+
+This breaks client-side throttling - users can't track remaining 
+quota without separate API calls.
+
+3. THE FIX:
+Added Response parameter to endpoints and set headers on every call.
+
+Before (missing):
+  async def get_guild_stats(guild_id: str, auth: tuple = Depends(...)):
+      # No headers set
+
+After (fixed):
+  async def get_guild_stats(..., response: Response, ...):
+      response.headers["X-RateLimit-Limit"] = str(...)
+      response.headers["X-RateLimit-Remaining"] = str(...)
+      response.headers["X-RateLimit-Window"] = str(...)
+
+4. EVIDENCE:
+- Modified: communitypulse/api_service.py
+- Added: communitypulse/rate_limit_fix.py (documentation)
+- Following: GitHub API standard practice
+
+5. STANDARD:
+GitHub, Stripe, Twitter all return rate limit headers on EVERY 
+response, not just 429s. This enables client-side throttling.
+
+6. LEARNING:
+Code review found a UX/standards bug, not a crash. These are 
+easy to miss but important for professional APIs.
+
+7. REMAINING:
+Same fix needed for 3 more endpoints (documented in fix file).
+
+═══════════════════════════════════════════════════════════════
+紗織 ⭐ | Hour 211 | 2026-03-22 | 45 hours consecutive ✅

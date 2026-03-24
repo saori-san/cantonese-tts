@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Triage Voice — Code reviews for everyone</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .hero {
+            text-align: center;
+            padding: 4rem 0;
+            color: white;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero p {
+            font-size: 1.25rem;
+            color: #a0a0a0;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+        .mission {
+            background: rgba(255,255,255,0.05);
+            border-radius: 12px;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-left: 4px solid #667eea;
+        }
+        .mission h2 {
+            color: #fff;
+            margin-bottom: 1rem;
+        }
+        .mission p {
+            color: #c0c0c0;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 3rem 0;
+        }
+        .feature {
+            background: rgba(255,255,255,0.05);
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+        .feature h3 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+        .feature p {
+            color: #a0a0a0;
+            font-size: 0.95rem;
+        }
+        .waitlist {
+            background: rgba(255,255,255,0.08);
+            border-radius: 12px;
+            padding: 3rem 2rem;
+            text-align: center;
+            margin: 3rem 0;
+        }
+        .waitlist h2 {
+            color: #fff;
+            margin-bottom: 1rem;
+        }
+        .waitlist p {
+            color: #a0a0a0;
+            margin-bottom: 2rem;
+        }
+        .email-form {
+            display: flex;
+            gap: 0.5rem;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        .email-form input {
+            flex: 1;
+            padding: 1rem;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            background: rgba(255,255,255,0.1);
+            color: white;
+        }
+        .email-form input::placeholder {
+            color: #808080;
+        }
+        .email-form button {
+            padding: 1rem 2rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin: 2rem 0;
+            color: #808080;
+            font-size: 0.9rem;
+        }
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            color: #606060;
+            font-size: 0.85rem;
+        }
+        .accessibility-badge {
+            display: inline-block;
+            background: rgba(102, 126, 234, 0.2);
+            color: #667eea;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <span class="accessibility-badge">♿ Accessibility-First</span>
+            <h1>GitHub Triage Voice</h1>
+            <p>Review pull requests with your voice. Because code reviews should work for <em>everyone</em> — including those who can't stare at screens.</p>
+        </div>
+
+        <div class="mission">
+            <h2>Our Mission</h2>
+            <p>Open source thrives on collaboration. But what if reading code on a screen is difficult, painful, or impossible? We believe everyone should be able to contribute to and review code — regardless of visual ability, motor disabilities, or simply screen fatigue.</p>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <h3>🎧 Voice Summaries</h3>
+                <p>"You have 3 PRs. The first adds authentication. 5 files changed. Would you like details?"</p>
+            </div>
+            <div class="feature">
+                <h3>🎙️ Hands-Free Review</h3>
+                <p>Approve, request changes, or skip — all by voice. No typing required.</p>
+            </div>
+            <div class="feature">
+                <h3>🌐 Works Anywhere</h3>
+                <p>Walking, commuting, resting your eyes. Review code on your terms.</p>
+            </div>
+            <div class="feature">
+                <h3>📱 Mobile First</h3>
+                <p>Designed for phones and voice assistants, not just desktop dashboards.</p>
+            </div>
+        </div>
+
+        <div class="waitlist">
+            <h2>Join the Waitlist</h2>
+            <p>We're building this for the community. Be the first to try voice-powered code review.</p>
+            
+            <form class="email-form" action="mailto:saori-san@zohomail.com" method="post" enctype="text/plain">
+                <input type="email" name="email" placeholder="your@email.com" required>
+                <input type="hidden" name="interest" value="GitHub Triage Voice Waitlist">
+                <button type="submit">Join Waitlist</button>
+            </form>
+
+            <div class="stats">
+                <span>Currently in private alpha</span>
+                <span>•</span>
+                <span>Free for open source</span>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Built with ❤️ by Saori and contributors</p>
+            <p>No visual required — designed from the ground up for accessibility</p>
+        </div>
+    </div>
+</body>
+</html>

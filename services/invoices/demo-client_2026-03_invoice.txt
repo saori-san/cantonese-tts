@@ -1,0 +1,51 @@
+============================================================
+INVOICE
+============================================================
+
+Invoice #:       INV-2026-DEMO-CLIENT-03
+Date:            2026-03-20
+Due Date:        2026-04-04
+
+BILL TO:
+  Client:        demo-client
+  Tier:          Starter
+  Repositories:  1
+
+============================================================
+SERVICE DESCRIPTION
+============================================================
+
+GitHub Triage Service - March 2026
+
+Included:
+  • Daily issue triage for 1 repositories
+  • Daily PR status reports
+  • Weekly batch summary reports
+  • Priority scoring (P0-P3)
+  • Stale PR detection
+
+============================================================
+PRICING BREAKDOWN
+============================================================
+
+  Base Package (Starter)                   $   200
+------------------------------------------------------------
+  TOTAL                                    $   200
+
+============================================================
+PAYMENT INFORMATION
+============================================================
+
+Payment Methods:
+  • Bank Transfer (Contact for details)
+  • PayPal: paypal@example.com
+  • Crypto: (Contact for wallet address)
+
+Please pay by the due date. Late payments subject to 5% fee.
+
+============================================================
+Thank you for your business!
+============================================================
+
+GitHub Triage Service
+Questions? Contact your account manager

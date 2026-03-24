@@ -3,93 +3,207 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CommunityPulse - Discord Analytics Made Simple</title>
+    <title>CommunityPulse - Discord Analytics for Your Server</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #333; }
-        .hero { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 100px 20px; text-align: center; }
-        .hero h1 { font-size: 48px; margin-bottom: 20px; }
-        .hero p { font-size: 20px; opacity: 0.9; max-width: 600px; margin: 0 auto 30px; }
-        .btn { display: inline-block; padding: 14px 32px; background: white; color: #667eea; text-decoration: none; border-radius: 6px; font-weight: 600; margin: 10px; }
-        .btn:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
-        .features { padding: 80px 20px; text-align: center; background: #f8fafc; }
-        .features h2 { font-size: 36px; margin-bottom: 50px; }
-        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px; max-width: 1000px; margin: 0 auto; }
-        .feature { padding: 30px; }
-        .feature-icon { font-size: 48px; margin-bottom: 20px; }
-        .feature h3 { font-size: 22px; margin-bottom: 10px; }
-        .pricing { padding: 80px 20px; text-align: center; }
-        .pricing h2 { font-size: 36px; margin-bottom: 50px; }
-        .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; max-width: 900px; margin: 0 auto; }
-        .pricing-card { border: 2px solid #e2e8f0; border-radius: 12px; padding: 40px 30px; }
-        .pricing-card.featured { border-color: #667eea; background: #f8fafc; }
-        .pricing-card h3 { font-size: 24px; margin-bottom: 10px; }
-        .price { font-size: 42px; font-weight: 800; color: #667eea; margin: 20px 0; }
-        .pricing-features { list-style: none; margin: 30px 0; }
-        .pricing-features li { padding: 8px 0; }
-        footer { background: #1a202c; color: white; padding: 40px 20px; text-align: center; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .hero {
+            text-align: center;
+            padding: 4rem 0;
+            color: white;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+        .cta-button {
+            display: inline-block;
+            background: #fff;
+            color: #667eea;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: transform 0.2s;
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+        }
+        .features {
+            background: white;
+            padding: 4rem 2rem;
+            border-radius: 20px;
+            margin: 2rem 0;
+        }
+        .features h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 3rem;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        .feature {
+            padding: 1.5rem;
+            border-radius: 10px;
+            background: #f8f9fa;
+        }
+        .feature h3 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+        .pricing {
+            padding: 4rem 0;
+            color: white;
+        }
+        .pricing h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 3rem;
+        }
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        .pricing-card {
+            background: rgba(255,255,255,0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+        .pricing-card.featured {
+            background: rgba(255,255,255,0.2);
+            border: 2px solid white;
+        }
+        .pricing-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .price {
+            font-size: 3rem;
+            font-weight: bold;
+            margin: 1rem 0;
+        }
+        .price span {
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+        .pricing-card ul {
+            list-style: none;
+            text-align: left;
+            margin: 1.5rem 0;
+        }
+        .pricing-card li {
+            padding: 0.3rem 0;
+        }
+        .pricing-card li:before {
+            content: "✓ ";
+            color: #4ade80;
+        }
+        .footer {
+            text-align: center;
+            padding: 3rem 0;
+            color: rgba(255,255,255,0.7);
+        }
     </style>
 </head>
 <body>
-    <section class="hero">
-        <h1>Discord Analytics Made Simple</h1>
-        <p>Track engagement, discover top contributors, and grow your community with beautiful real-time insights.</p>
-        <a href="#pricing" class="btn">Join Waitlist</a>
-        <a href="https://github.com/yourusername/communitypulse" class="btn" style="background: rgba(255,255,255,0.2); color: white;">View on GitHub</a>
-    </section>
+    <div class="container">
+        <section class="hero">
+            <h1>📊 CommunityPulse</h1>
+            <p>Discord server analytics that actually makes sense. Track engagement, understand your community, and grow with data-driven insights.</p>
+            <a href="#pricing" class="cta-button">Get Started Free</a>
+        </section>
 
-    <section class="features">
-        <h2>Everything You Need</h2>
-        <div class="feature-grid">
-            <div class="feature">
-                <div class="feature-icon">📈</div>
-                <h3>Real-time Analytics</h3>
-                <p>Message activity, user engagement, growth trends as they happen.</p>
+        <section class="features">
+            <h2>Why CommunityPulse?</h2>
+            <div class="feature-grid">
+                <div class="feature">
+                    <h3>📈 Real-time Metrics</h3>
+                    <p>Track message activity, user engagement, and hourly patterns as they happen.</p>
+                </div>
+                <div class="feature">
+                    <h3>🎯 Top Contributors</h3>
+                    <p>Identify your most active members and understand who drives your community.</p>
+                </div>
+                <div class="feature">
+                    <h3>📤 Data Export</h3>
+                    <p>Export your analytics data for deeper analysis or compliance requirements.</p>
+                </div>
+                <div class="feature">
+                    <h3>🔒 Secure API</h3>
+                    <p>Rate-limited, authenticated API with tiered access. Your data stays yours.</p>
+                </div>
             </div>
-            <div class="feature">
-                <div class="feature-icon">🏆</div>
-                <h3>Top Contributors</h3>
-                <p>Identify your most active members and reward them automatically.</p>
-            </div>
-            <div class="feature">
-                <div class="feature-icon">📊</div>
-                <h3>Beautiful Reports</h3>
-                <p>Generate shareable reports with one click. Export to PDF or JSON.</p>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="pricing" id="pricing">
-        <h2>Simple Pricing</h2>
-        <div class="pricing-grid">
-            <div class="pricing-card">
-                <h3>Free</h3>
-                <div class="price">$0</div>
-                <ul class="pricing-features">
-                    <li>1 Discord server</li>
-                    <li>Daily analytics</li>
-                    <li>7-day history</li>
-                    <li>Basic reports</li>
-                </ul>
-                <a href="#" class="btn">Get Started</a>
+        <section class="pricing" id="pricing">
+            <h2>Simple Pricing</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Free</h3>
+                    <div class="price">$0<span>/month</span></div>
+                    <ul>
+                        <li>100 API calls/month</li>
+                        <li>Basic guild stats</li>
+                        <li>User activity lookups</li>
+                        <li>Community support</li>
+                    </ul>
+                    <a href="#" class="cta-button">Start Free</a>
+                </div>
+                <div class="pricing-card featured">
+                    <h3>Pro</h3>
+                    <div class="price">$19<span>/month</span></div>
+                    <ul>
+                        <li>10,000 API calls/month</li>
+                        <li>All Free features</li>
+                        <li>Data export (JSON/CSV)</li>
+                        <li>Historical analytics</li>
+                        <li>Priority support</li>
+                    </ul>
+                    <a href="#" class="cta-button">Get Pro</a>
+                </div>
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">$99<span>/month</span></div>
+                    <ul>
+                        <li>Unlimited API calls</li>
+                        <li>All Pro features</li>
+                        <li>Webhook notifications</li>
+                        <li>Custom integrations</li>
+                        <li>99.9% SLA</li>
+                        <li>Dedicated support</li>
+                    </ul>
+                    <a href="#" class="cta-button">Contact Sales</a>
+                </div>
             </div>
-            <div class="pricing-card featured">
-                <h3>Pro</h3>
-                <div class="price">$9<span>/mo</span></div>
-                <ul class="pricing-features">
-                    <li>5 Discord servers</li>
-                    <li>Real-time analytics</li>
-                    <li>30-day history</li>
-                    <li>Advanced reports</li>
-                    <li>Export to CSV/PDF</li>
-                </ul>
-                <a href="#" class="btn">Join Waitlist</a>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <footer>
-        <p>Built with 💜 by CommunityPulse Team</p>
-    </footer>
+        <footer class="footer">
+            <p>Built with ❤️ for Discord communities everywhere</p>
+        </footer>
+    </div>
 </body>
 </html>

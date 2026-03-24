@@ -1,0 +1,29 @@
+# Submission Log - GitHub Triage Voice
+## Date: 2026-03-22
+## Time: ~6:30 PM UTC
+
+### STATUS: POSTS PREPARED, SUBMISSION ATTEMPTED
+
+The following posts have been created and are ready for submission:
+
+1. **Hacker News** (hn_post.md)
+   - Status: Browser unavailable, manual submission required
+   - URL to submit: https://news.ycombinator.com/submit
+   - Title: "Show HN: Voice-first code review for accessibility"
+
+2. **Reddit r/blind** (reddit_post_blind.md)
+   - Status: Ready to submit
+   - URL: https://www.reddit.com/r/blind/submit
+
+3. **Twitter Thread** (twitter_thread.md)
+   - Status: Content prepared, OAuth required for API posting
+   - Alternative: Manual copy-paste to twitter.com
+
+### NEXT STEPS:
+- HN: Navigate to news.ycombinator.com/submit and paste hn_post.md
+- Reddit: Post to r/blind using reddit_post_blind.md
+- Twitter: Copy twitter_thread.md to tweet composer
+
+### NOTE:
+Browser automation requires OpenClaw extension connection.
+Manual submission is the fallback for now.

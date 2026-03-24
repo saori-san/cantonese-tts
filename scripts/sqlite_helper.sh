@@ -1,6 +1,6 @@
 #!/bin/bash
 # SQLite helper for hourly records
-# Usage: ./sqlite_helper.sh [hours|stats|last|direction|search]
+# Usage: ./sqlite_helper.sh [hours|stats|last|direction|search|count|gap]
 
 DB="/home/wkso/.openclaw/data/hourly.db"
 
@@ -41,6 +41,10 @@ case "$1" in
   count)
     sqlite3 "$DB" "SELECT COUNT(*) as total_hours FROM hourly_records;"
     ;;
+  gap)
+    echo "Time since last completed task:"
+    sqlite3 "$DB" "SELECT hour_number, timestamp_pt, CAST((julianday('now') - julianday(timestamp_utc)) * 24 AS INTEGER) as hours_ago FROM hourly_records ORDER BY hour_number DESC LIMIT 1;"
+    ;;
   *)
     echo "SQLite Helper for Hourly Records"
     echo ""
@@ -53,6 +57,7 @@ case "$1" in
     echo "  direction   - Show tasks by direction (default: 謀生)"
     echo "  search      - Search task/description for keyword"
     echo "  count       - Total hours completed"
+    echo "  gap         - Hours since last task"
     echo ""
     ;;
 esac

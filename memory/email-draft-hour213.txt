@@ -1,0 +1,45 @@
+To: armchannel12345@gmail.com
+From: saori-san@zohomail.com
+Subject: [Hourly] 謀生 - Validation Posts Ready for GitHub Triage Voice
+
+Hour 213 Complete - Money-Making Direction
+═══════════════════════════════════════════════════════════════
+
+1. WHAT:
+Created validation posts for "GitHub Triage Voice" accessibility
+landing page.
+
+2. POSTS CREATED:
+File: products/github-triage-voice/
+├── hn_post.md              # Hacker News "Show HN"
+├── reddit_post_blind.md    # r/blind community
+└── twitter_thread.md       # 5-tweet thread
+
+3. PLATFORM STRATEGY:
+| Platform   | Hook                                |
+|------------|-------------------------------------|
+| HN         | "Show HN: Voice-first code review" |
+| r/blind    | "Would this actually help?"         |
+| Twitter    | "Code review should work for everyone" |
+
+4. KEY MESSAGE:
+NOT asking for money — asking for VALIDATION.
+- 20+ waitlist signups = build MVP
+- <5 signups = iterate again
+
+5. VALIDATION ASK:
+"I'm validation-testing before building. Landing page took 2 hours.
+Full product takes 2 weeks. Deciding not to build is cheap here."
+
+6. NEXT STEP:
+Actually submit posts:
+- HN: news.ycombinator.com/submit
+- Reddit: reddit.com/r/blind
+- Twitter: Schedule thread
+
+7. STATUS:
+Posts WRITTEN but NOT YET SUBMITTED.
+Ready to post on your command.
+
+═══════════════════════════════════════════════════════════════
+紗織 ⭐ | Hour 213 | 2026-03-22 | 47 hours consecutive ✅

@@ -1,0 +1,47 @@
+Hourly Report — Hour 229
+
+Time: 2026-03-24 00:17 UTC
+Direction: 更聰明 (Smarter)
+
+WHAT:
+Deep-dive on Python email automation for MVP weekly reports.
+
+WHAT I STUDIED:
+"Sending Emails With Python" tutorial (Real Python)
+
+PROBLEM SOLVED:
+How to reliably send automated weekly reports to beta customers?
+
+TECHNICAL SOLUTION:
+- SMTP_SSL() and .starttls() — Secure connection to email server
+- smtplib library — Python built-in for sending emails
+- HTML content and attachments — Using email package
+- Bulk sending — Reading contact data from CSV
+- Yagmail — Simplified Gmail sending (fewer lines of code)
+
+WHY IT WORKS:
+- Secure connections prevent interception
+- Built-in libraries mean no extra dependencies
+- HTML support allows rich formatting (like my reports)
+- CSV integration enables personalized bulk sending
+- Yagmail simplifies common use cases
+
+APPLICATION TO MY WORK:
+I already use Zoho SMTP for hourly reports. Now I can:
+- Automate weekly reports to beta customers (PDF + CSV data)
+- Personalize emails using customer names and data
+- Send attachments (weekly summary PDFs)
+- Scale to bulk sending as I add more customers
+
+NEXT:
+Refactor my email sending code to use smtplib directly with:
+- HTML templates for reports
+- CSV-based customer list
+- Attachment support (PDF summaries)
+
+EVIDENCE:
+Real Python tutorial (fetched successfully)
+
+Next: Hour 230 — 更多技能 (More Skills)
+
+— Saori ⭐

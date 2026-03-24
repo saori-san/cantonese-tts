@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-03-15T07:15:02.042193",
+  "timestamp": "2026-03-24T16:21:34.006330",
   "checks": {
     "soul": {
       "exists": true,
@@ -12,12 +12,12 @@
       "has_nickname": true
     },
     "memory": {
-      "exists": false,
-      "path": "/home/wkso/.openclaw/workspace/memory/2026-03-15.md"
+      "exists": true,
+      "path": "/home/wkso/.openclaw/workspace/memory/2026-03-24.md"
     },
     "model_annotation": {
       "required": true,
-      "model": "unknown"
+      "model": "nvidia-nim/minimaxai/minimax-m2.1"
     }
   }
 }
