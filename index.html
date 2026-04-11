@@ -81,6 +81,7 @@
             text-decoration: none;
             display: inline-block;
             text-align: center;
+            margin-bottom: 10px;
         }
         .btn:hover {
             transform: translateY(-2px);
@@ -93,6 +94,15 @@
             opacity: 0.6;
             cursor: not-allowed;
             transform: none;
+        }
+        .btn-secondary {
+            background: #f5f5f5;
+            color: #333;
+            border: 1px solid #ddd;
+        }
+        .btn-secondary:hover {
+            background: #e8e8e8;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
         }
         .status {
             margin-top: 15px;
@@ -138,21 +148,44 @@
         .note strong {
             color: #f39c12;
         }
-        .debug-info {
+        .url-box {
             margin-top: 20px;
             padding: 15px;
             background: #f8f9fa;
-            border: 1px solid #dee2e6;
+            border: 2px solid #dee2e6;
             border-radius: 8px;
             font-size: 12px;
             word-break: break-all;
         }
-        .debug-info code {
+        .url-box strong {
+            display: block;
+            margin-bottom: 10px;
+            color: #495057;
+        }
+        .url-box code {
             display: block;
             margin-top: 10px;
             padding: 10px;
             background: #e9ecef;
             border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 11px;
+            max-height: 100px;
+            overflow-y: auto;
+        }
+        .copy-btn {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-top: 10px;
+            font-weight: 600;
+        }
+        .copy-btn:hover {
+            background: #218838;
         }
     </style>
 </head>
@@ -161,7 +194,7 @@
         <h1>🔊 廣東話語音服務</h1>
         <p class="subtitle">
             送給爸爸的禮物 <span class="heart">❤️</span><br>
-            輸入文字，在新分頁生成廣東話語音
+            輸入文字，生成廣東話語音
         </p>
 
         <div class="input-group">
@@ -174,15 +207,20 @@
         </div>
 
         <button class="btn" id="generate-btn" onclick="generateTTS()">
-            🔊 生成語音（在新分頁打開）
+            🔊 生成語音（自動打開）
+        </button>
+
+        <button class="btn btn-secondary" onclick="copyAndOpen()">
+            📋 複製網址並手動打開
         </button>
 
         <div id="status"></div>
 
         <div class="note">
-            <strong>💡 提示：</strong><br>
-            語音由 Google Translate TTS 生成（香港廣東話）<br>
-            首次使用時，瀏覽器可能會詢問是否打開新分頁，請允許
+            <strong>💡 使用方法：</strong><br>
+            1. 點擊「生成語音」按鈕，系統會嘗試自動打開<br>
+            2. 如果失敗，點擊「複製網址並手動打開」按鈕<br>
+            3. 在新分頁貼上網址，按 Enter 即可
         </div>
 
         <div class="examples">
@@ -194,14 +232,16 @@
             <button class="example-btn" onclick="setExample('Hello, this is a test of Cantonese TTS.')">English test</button>
         </div>
 
-        <div class="debug-info">
-            <strong>🔍 調試資訊：</strong>
-            <p>如果你看到 "Failed to fetch" 錯誤，請複製下方網址到新分頁打開：</p>
+        <div class="url-box">
+            <strong>🔗 語音網址（可複製）：</strong>
             <code id="debug-url">等待生成...</code>
+            <button class="copy-btn" onclick="copyUrl()">複製網址</button>
         </div>
     </div>
 
     <script>
+        let currentTtsUrl = '';
+
         function setExample(text) {
             document.getElementById('text-input').value = text;
             updateDebugUrl(text);
@@ -209,9 +249,8 @@
 
         function updateDebugUrl(text) {
             const encodedText = encodeURIComponent(text);
-            // Use clean URL without client=tw-ob
-            const ttsUrl = `https://translate.google.com/translate_tts?ie=UTF-8&oe=UTF-8&tl=yue-HK&q=${encodedText}`;
-            document.getElementById('debug-url').textContent = ttsUrl;
+            currentTtsUrl = `https://translate.google.com/translate_tts?ie=UTF-8&oe=UTF-8&tl=yue-HK&q=${encodedText}`;
+            document.getElementById('debug-url').textContent = currentTtsUrl;
         }
 
         function showStatus(message, type) {
@@ -225,23 +264,71 @@
             }, 5000);
         }
 
+        function copyUrl() {
+            if (!currentTtsUrl) {
+                showStatus('⚠️ 請先輸入文字', 'error');
+                return;
+            }
+            navigator.clipboard.writeText(currentTtsUrl).then(() => {
+                showStatus('✅ 網址已複製到剪貼簿！', 'success');
+            }).catch(err => {
+                // Fallback for older browsers
+                const textArea = document.createElement('textarea');
+                textArea.value = currentTtsUrl;
+                document.body.appendChild(textArea);
+                textArea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textArea);
+                showStatus('✅ 網址已複製到剪貼簿！', 'success');
+            });
+        }
+
+        function copyAndOpen() {
+            const text = document.getElementById('text-input').value.trim();
+            if (!text) {
+                showStatus('⚠️ 請先輸入文字', 'error');
+                return;
+            }
+
+            updateDebugUrl(text);
+            copyUrl();
+            
+            // Open new tab for pasting
+            setTimeout(() => {
+                const newWindow = window.open('', '_blank');
+                if (newWindow) {
+                    newWindow.document.write(`
+                        <html>
+                        <head><title>貼上語音網址</title></head>
+                        <body style="display:flex;align-items:center;justify-content:center;height:100vh;font-family:sans-serif;">
+                            <div style="text-align:center;">
+                                <h2>請貼上語音網址</h2>
+                                <p>已複製網址到剪貼簿，請按 <strong>Ctrl+V</strong> (或 Cmd+V) 貼上，然後按 Enter</p>
+                                <input type="text" style="width:400px;padding:10px;font-size:16px;" autofocus>
+                                <p style="color:#666;margin-top:20px;">如果無自動聚焦，請點擊上方輸入框後貼上</p>
+                            </div>
+                        </body>
+                        </html>
+                    `);
+                }
+            }, 500);
+        }
+
         function generateTTS() {
             const text = document.getElementById('text-input').value.trim();
-            const btn = document.getElementById('generate-btn');
 
             if (!text) {
                 showStatus('⚠️ 請先輸入文字', 'error');
                 return;
             }
 
-            // Use clean URL without client=tw-ob to avoid 404
             const encodedText = encodeURIComponent(text);
             const ttsUrl = `https://translate.google.com/translate_tts?ie=UTF-8&oe=UTF-8&tl=yue-HK&q=${encodedText}`;
 
             // Update debug info
             updateDebugUrl(text);
 
-            // Use anchor tag click simulation (bypasses CORS, mimics user action)
+            // Try automatic opening with anchor tag method
             const link = document.createElement('a');
             link.href = ttsUrl;
             link.target = '_blank';
