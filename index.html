@@ -93,18 +93,6 @@
             cursor: not-allowed;
             transform: none;
         }
-        .btn-secondary {
-            background: #6c757d;
-            margin-top: 10px;
-        }
-        .audio-container {
-            margin-top: 30px;
-            text-align: center;
-        }
-        audio {
-            width: 100%;
-            margin-top: 15px;
-        }
         .status {
             margin-top: 15px;
             padding: 10px;
@@ -118,10 +106,6 @@
         .status.error {
             background: #f8d7da;
             color: #721c24;
-        }
-        .status.loading {
-            background: #e7f3ff;
-            color: #004085;
         }
         .examples {
             margin-top: 30px;
@@ -153,24 +137,21 @@
         .note strong {
             color: #f39c12;
         }
-        .instructions {
-            background: #e7f3ff;
-            border: 1px solid #667eea;
-            padding: 20px;
+        .debug-info {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
             border-radius: 8px;
-            margin: 20px 0;
+            font-size: 12px;
+            word-break: break-all;
         }
-        .instructions h3 {
-            color: #004085;
-            margin-bottom: 15px;
-        }
-        .instructions ol {
-            margin: 0 0 0 20px;
-            color: #004085;
-            line-height: 2;
-        }
-        .instructions li {
-            margin: 8px 0;
+        .debug-info code {
+            display: block;
+            margin-top: 10px;
+            padding: 10px;
+            background: #e9ecef;
+            border-radius: 4px;
         }
     </style>
 </head>
@@ -181,16 +162,6 @@
             送給爸爸的禮物 <span class="heart">❤️</span><br>
             輸入文字，在新分頁生成廣東話語音
         </p>
-
-        <div class="instructions">
-            <h3>📱 使用步驟：</h3>
-            <ol>
-                <li>在下方輸入框輸入文字（或直接點擊範例）</li>
-                <li>點擊「生成語音」按鈕</li>
-                <li>在新分頁中，點擊播放按鈕聽語音</li>
-                <li>可下載 MP3 保存</li>
-            </ol>
-        </div>
 
         <div class="input-group">
             <label for="text-input">輸入文字（繁體中文或英文）：</label>
@@ -205,6 +176,8 @@
             🔊 生成語音（在新分頁打開）
         </button>
 
+        <div id="status"></div>
+
         <div class="note">
             <strong>💡 提示：</strong><br>
             語音由 Google Translate TTS 生成（香港廣東話）<br>
@@ -214,16 +187,40 @@
         <div class="examples">
             <h3 style="margin-bottom: 10px; color: #555;">範例：</h3>
             <button class="example-btn" onclick="setExample('多謝你，辛苦了！')">多謝你，辛苦了！</button>
-            <button class="example-btn" onclick="setExample('今日天氣真好，出去走走吧！')">今日天氣真好</button>
+            <button class="example-btn" onclick="setExample('今日天氣真好，出去走吧！')">今日天氣真好</button>
             <button class="example-btn" onclick="setExample('祝你身體健康，天天開心！')">祝你身體健康</button>
             <button class="example-btn" onclick="setExample('我愛你，爸爸媽媽！')">我愛你，爸爸媽媽！</button>
             <button class="example-btn" onclick="setExample('Hello, this is a test of Cantonese TTS.')">English test</button>
+        </div>
+
+        <div class="debug-info">
+            <strong>🔍 調試資訊：</strong>
+            <p>如果你看到 "Failed to fetch" 錯誤，請複製下方網址到新分頁打開：</p>
+            <code id="debug-url">等待生成...</code>
         </div>
     </div>
 
     <script>
         function setExample(text) {
             document.getElementById('text-input').value = text;
+            updateDebugUrl(text);
+        }
+
+        function updateDebugUrl(text) {
+            const encodedText = encodeURIComponent(text);
+            const ttsUrl = `https://translate.google.com/translate_tts?ie=UTF-8&oe=UTF-8&tl=yue-HK&client=tw-ob&q=${encodedText}`;
+            document.getElementById('debug-url').textContent = ttsUrl;
+        }
+
+        function showStatus(message, type) {
+            const statusDiv = document.getElementById('status');
+            statusDiv.innerHTML = message;
+            statusDiv.className = `status ${type}`;
+            statusDiv.style.display = 'block';
+            
+            setTimeout(() => {
+                statusDiv.style.display = 'none';
+            }, 5000);
         }
 
         function generateTTS() {
@@ -231,39 +228,34 @@
             const btn = document.getElementById('generate-btn');
 
             if (!text) {
-                alert('⚠️ 請先輸入文字');
+                showStatus('⚠️ 請先輸入文字', 'error');
                 return;
             }
 
-            // Generate Google TTS URL
+            // Try multiple Google TTS endpoints
             const encodedText = encodeURIComponent(text);
-            const ttsUrl = `https://translate.google.com/translate_tts?ie=UTF-8&oe=UTF-8&tl=yue-HK&client=tw-ob&q=${encodedText}`;
+            const urls = [
+                // Option 1: Standard Google Translate TTS
+                `https://translate.google.com/translate_tts?ie=UTF-8&oe=UTF-8&tl=yue-HK&client=tw-ob&q=${encodedText}`,
+                // Option 2: Google CN (sometimes works when .com fails)
+                `https://translate.google.cn/translate_tts?ie=UTF-8&oe=UTF-8&tl=yue-HK&client=tw-ob&q=${encodedText}`,
+                // Option 3: Without client parameter
+                `https://translate.google.com/translate_tts?ie=UTF-8&oe=UTF-8&tl=yue-HK&q=${encodedText}`
+            ];
+
+            // Update debug info
+            updateDebugUrl(text);
+
+            // Try opening the first URL
+            const newWindow = window.open(urls[0], '_blank');
             
-            // Open in new tab/window to avoid CORS/referrer issues
-            window.open(ttsUrl, '_blank');
-            
-            // Show success message
+            if (!newWindow || newWindow.closed || typeof newWindow.closed == 'undefined') {
+                // Popup blocked - show manual link
+                showStatus('🚫 彈出視窗被封鎖，請點擊下方調試資訊中的網址', 'error');
+                return;
+            }
+
             showStatus('✅ 語音已在新分頁打開！請點擊播放按鈕。', 'success');
-        }
-
-        function showStatus(message, type) {
-            const statusDiv = document.getElementById('status') || createStatusDiv();
-            statusDiv.innerHTML = message;
-            statusDiv.className = `status ${type}`;
-            statusDiv.style.display = 'block';
-            
-            // Auto-hide after 5 seconds
-            setTimeout(() => {
-                statusDiv.style.display = 'none';
-            }, 5000);
-        }
-
-        function createStatusDiv() {
-            const div = document.createElement('div');
-            div.id = 'status';
-            div.className = 'status';
-            document.querySelector('.container').appendChild(div);
-            return div;
         }
 
         // Allow Ctrl+Enter to trigger generation
@@ -272,6 +264,9 @@
                 generateTTS();
             }
         });
+
+        // Initialize debug URL on load
+        updateDebugUrl('你好，我叫做糸絢。多謝你，大俠。');
     </script>
 </body>
 </html>
