@@ -77,6 +77,9 @@
             width: 100%;
             font-weight: 600;
             transition: transform 0.2s, box-shadow 0.2s;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
         }
         .btn:hover {
             transform: translateY(-2px);
@@ -89,6 +92,10 @@
             opacity: 0.6;
             cursor: not-allowed;
             transform: none;
+        }
+        .btn-secondary {
+            background: #6c757d;
+            margin-top: 10px;
         }
         .audio-container {
             margin-top: 30px;
@@ -146,6 +153,25 @@
         .note strong {
             color: #f39c12;
         }
+        .instructions {
+            background: #e7f3ff;
+            border: 1px solid #667eea;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .instructions h3 {
+            color: #004085;
+            margin-bottom: 15px;
+        }
+        .instructions ol {
+            margin: 0 0 0 20px;
+            color: #004085;
+            line-height: 2;
+        }
+        .instructions li {
+            margin: 8px 0;
+        }
     </style>
 </head>
 <body>
@@ -153,8 +179,18 @@
         <h1>🔊 廣東話語音服務</h1>
         <p class="subtitle">
             送給爸爸的禮物 <span class="heart">❤️</span><br>
-            輸入文字，立即生成廣東話語音
+            輸入文字，在新分頁生成廣東話語音
         </p>
+
+        <div class="instructions">
+            <h3>📱 使用步驟：</h3>
+            <ol>
+                <li>在下方輸入框輸入文字（或直接點擊範例）</li>
+                <li>點擊「生成語音」按鈕</li>
+                <li>在新分頁中，點擊播放按鈕聽語音</li>
+                <li>可下載 MP3 保存</li>
+            </ol>
+        </div>
 
         <div class="input-group">
             <label for="text-input">輸入文字（繁體中文或英文）：</label>
@@ -166,25 +202,13 @@
         </div>
 
         <button class="btn" id="generate-btn" onclick="generateTTS()">
-            🔊 生成語音
+            🔊 生成語音（在新分頁打開）
         </button>
-
-        <div class="audio-container" id="audio-container" style="display: none;">
-            <p style="margin-bottom: 10px; color: #666;">語音已生成，點擊播放：</p>
-            <audio id="audio-player" controls></audio>
-            <div style="margin-top: 15px;">
-                <a id="download-link" href="#" download="cantonese-tts.mp3" class="btn" style="display: inline-block; width: auto; padding: 10px 20px; font-size: 16px; margin-top: 10px;">
-                    📥 下載 MP3
-                </a>
-            </div>
-        </div>
-
-        <div id="status"></div>
 
         <div class="note">
             <strong>💡 提示：</strong><br>
             語音由 Google Translate TTS 生成（香港廣東話）<br>
-            如果播放失敗，請檢查網絡連接或重試
+            首次使用時，瀏覽器可能會詢問是否打開新分頁，請允許
         </div>
 
         <div class="examples">
@@ -202,53 +226,44 @@
             document.getElementById('text-input').value = text;
         }
 
-        function showStatus(message, type) {
-            const statusDiv = document.getElementById('status');
-            statusDiv.innerHTML = message;
-            statusDiv.className = `status ${type}`;
-            statusDiv.style.display = message ? 'block' : 'none';
-        }
-
         function generateTTS() {
             const text = document.getElementById('text-input').value.trim();
             const btn = document.getElementById('generate-btn');
-            const audioContainer = document.getElementById('audio-container');
-            const audioPlayer = document.getElementById('audio-player');
-            const downloadLink = document.getElementById('download-link');
 
             if (!text) {
-                showStatus('⚠️ 請先輸入文字', 'error');
+                alert('⚠️ 請先輸入文字');
                 return;
             }
 
-            // Disable button during generation
-            btn.disabled = true;
-            btn.textContent = '⏳ 生成中...';
-            showStatus('🔄 正在生成語音，請稍候...', 'loading');
-            audioContainer.style.display = 'none';
-
-            // Use Google Translate TTS direct URL (no fetch, just set audio src)
-            // This bypasses CORS because browser allows loading audio resources
+            // Generate Google TTS URL
             const encodedText = encodeURIComponent(text);
             const ttsUrl = `https://translate.google.com/translate_tts?ie=UTF-8&oe=UTF-8&tl=yue-HK&client=tw-ob&q=${encodedText}`;
             
-            // Set audio source and try to play
-            audioPlayer.src = ttsUrl;
-            downloadLink.href = ttsUrl;
+            // Open in new tab/window to avoid CORS/referrer issues
+            window.open(ttsUrl, '_blank');
             
-            // Show audio player
-            audioContainer.style.display = 'block';
-            
-            // Try to play automatically
-            audioPlayer.play().then(() => {
-                showStatus('✅ 生成成功！', 'success');
-            }).catch(error => {
-                console.error('Playback failed:', error);
-                showStatus('✅ 語音已準備好，請點擊播放', 'success');
-            });
+            // Show success message
+            showStatus('✅ 語音已在新分頁打開！請點擊播放按鈕。', 'success');
+        }
 
-            btn.disabled = false;
-            btn.textContent = '🔊 生成語音';
+        function showStatus(message, type) {
+            const statusDiv = document.getElementById('status') || createStatusDiv();
+            statusDiv.innerHTML = message;
+            statusDiv.className = `status ${type}`;
+            statusDiv.style.display = 'block';
+            
+            // Auto-hide after 5 seconds
+            setTimeout(() => {
+                statusDiv.style.display = 'none';
+            }, 5000);
+        }
+
+        function createStatusDiv() {
+            const div = document.createElement('div');
+            div.id = 'status';
+            div.className = 'status';
+            document.querySelector('.container').appendChild(div);
+            return div;
         }
 
         // Allow Ctrl+Enter to trigger generation
