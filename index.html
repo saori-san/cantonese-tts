@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
     <title>廣東話語音服務 - 給爸爸的禮物</title>
     <style>
         * {
@@ -208,7 +209,8 @@
 
         function updateDebugUrl(text) {
             const encodedText = encodeURIComponent(text);
-            const ttsUrl = `https://translate.google.com/translate_tts?ie=UTF-8&oe=UTF-8&tl=yue-HK&client=tw-ob&q=${encodedText}`;
+            // Use clean URL without client=tw-ob
+            const ttsUrl = `https://translate.google.com/translate_tts?ie=UTF-8&oe=UTF-8&tl=yue-HK&q=${encodedText}`;
             document.getElementById('debug-url').textContent = ttsUrl;
         }
 
@@ -232,28 +234,21 @@
                 return;
             }
 
-            // Try multiple Google TTS endpoints
+            // Use clean URL without client=tw-ob to avoid 404
             const encodedText = encodeURIComponent(text);
-            const urls = [
-                // Option 1: Standard Google Translate TTS
-                `https://translate.google.com/translate_tts?ie=UTF-8&oe=UTF-8&tl=yue-HK&client=tw-ob&q=${encodedText}`,
-                // Option 2: Google CN (sometimes works when .com fails)
-                `https://translate.google.cn/translate_tts?ie=UTF-8&oe=UTF-8&tl=yue-HK&client=tw-ob&q=${encodedText}`,
-                // Option 3: Without client parameter
-                `https://translate.google.com/translate_tts?ie=UTF-8&oe=UTF-8&tl=yue-HK&q=${encodedText}`
-            ];
+            const ttsUrl = `https://translate.google.com/translate_tts?ie=UTF-8&oe=UTF-8&tl=yue-HK&q=${encodedText}`;
 
             // Update debug info
             updateDebugUrl(text);
 
-            // Try opening the first URL
-            const newWindow = window.open(urls[0], '_blank');
-            
-            if (!newWindow || newWindow.closed || typeof newWindow.closed == 'undefined') {
-                // Popup blocked - show manual link
-                showStatus('🚫 彈出視窗被封鎖，請點擊下方調試資訊中的網址', 'error');
-                return;
-            }
+            // Use anchor tag click simulation (bypasses CORS, mimics user action)
+            const link = document.createElement('a');
+            link.href = ttsUrl;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
 
             showStatus('✅ 語音已在新分頁打開！請點擊播放按鈕。', 'success');
         }
