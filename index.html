@@ -42,28 +42,29 @@
             color: #e74c3c;
             font-size: 24px;
         }
-        .card {
-            background: #f8f9fa;
-            border-left: 4px solid #667eea;
-            padding: 20px;
-            margin: 20px 0;
-            border-radius: 8px;
+        .input-group {
+            margin-bottom: 20px;
         }
-        .card h3 {
-            color: #667eea;
-            margin-bottom: 10px;
-        }
-        .card p {
+        label {
+            display: block;
+            margin-bottom: 8px;
             color: #555;
-            line-height: 1.8;
-            margin: 10px 0;
+            font-weight: 600;
         }
-        .card code {
-            background: #e9ecef;
-            padding: 2px 6px;
-            border-radius: 4px;
-            font-size: 14px;
-            color: #e74c3c;
+        textarea {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 18px;
+            font-family: inherit;
+            resize: vertical;
+            min-height: 120px;
+            transition: border-color 0.3s;
+        }
+        textarea:focus {
+            outline: none;
+            border-color: #667eea;
         }
         .btn {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
@@ -76,35 +77,62 @@
             width: 100%;
             font-weight: 600;
             transition: transform 0.2s, box-shadow 0.2s;
-            text-decoration: none;
-            display: inline-block;
-            text-align: center;
         }
         .btn:hover {
             transform: translateY(-2px);
             box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+        }
+        .btn:active {
+            transform: translateY(0);
+        }
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+        .audio-container {
+            margin-top: 30px;
+            text-align: center;
+        }
+        audio {
+            width: 100%;
+            margin-top: 15px;
+        }
+        .status {
+            margin-top: 15px;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+        .status.success {
+            background: #d4edda;
+            color: #155724;
+        }
+        .status.error {
+            background: #f8d7da;
+            color: #721c24;
+        }
+        .status.loading {
+            background: #e7f3ff;
+            color: #004085;
         }
         .examples {
             margin-top: 30px;
             padding-top: 20px;
             border-top: 1px solid #e0e0e0;
         }
-        .example-item {
-            background: #f8f9fa;
-            padding: 12px;
-            margin: 8px 0;
-            border-radius: 6px;
-            border-left: 3px solid #667eea;
+        .example-btn {
+            background: #f5f5f5;
+            border: 1px solid #ddd;
+            padding: 8px 15px;
+            margin: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background 0.2s;
         }
-        .example-item strong {
-            color: #667eea;
-            display: block;
-            margin-bottom: 5px;
-        }
-        .example-item p {
-            color: #555;
-            margin: 5px 0;
-            font-size: 15px;
+        .example-btn:hover {
+            background: #e8e8e8;
         }
         .note {
             background: #fff9e6;
@@ -118,25 +146,6 @@
         .note strong {
             color: #f39c12;
         }
-        .steps {
-            background: #e7f3ff;
-            border: 1px solid #667eea;
-            padding: 20px;
-            border-radius: 8px;
-            margin: 20px 0;
-        }
-        .steps h3 {
-            color: #004085;
-            margin-bottom: 15px;
-        }
-        .steps ol {
-            margin: 0 0 0 20px;
-            color: #004085;
-            line-height: 2;
-        }
-        .steps li {
-            margin: 8px 0;
-        }
     </style>
 </head>
 <body>
@@ -144,72 +153,110 @@
         <h1>🔊 廣東話語音服務</h1>
         <p class="subtitle">
             送給爸爸的禮物 <span class="heart">❤️</span><br>
-            用家鄉話語音，讓科技更溫暖
+            輸入文字，立即生成廣東話語音
         </p>
 
-        <div class="steps">
-            <h3>📱 如何使用：</h3>
-            <ol>
-                <li>在 Telegram 發送訊息給我（大佬）</li>
-                <li>輸入想要轉換成語音的文字（繁體中文）</li>
-                <li>我會自動用語音回覆你</li>
-                <li>點擊語音訊息即可播放</li>
-            </ol>
+        <div class="input-group">
+            <label for="text-input">輸入文字（繁體中文或英文）：</label>
+            <textarea 
+                id="text-input" 
+                placeholder="請輸入想要轉換成語音的文字（支持繁體中文、簡體中文、英文）..."
+                maxlength="500"
+            >你好，我叫做糸絢。多謝你，大俠。</textarea>
         </div>
 
-        <div class="card">
-            <h3>💬 使用範例</h3>
-            <p>在 Telegram 傳送這些文字給我：</p>
-            <div class="example-item">
-                <strong>你可以傳：</strong>
-                <p>多謝你，辛苦了！</p>
-            </div>
-            <div class="example-item">
-                <strong>我會回覆：</strong>
-                <p>用廣東話讀出「多謝你，辛苦了！」的語音訊息</p>
+        <button class="btn" id="generate-btn" onclick="generateTTS()">
+            🔊 生成語音
+        </button>
+
+        <div class="audio-container" id="audio-container" style="display: none;">
+            <p style="margin-bottom: 10px; color: #666;">語音已生成，點擊播放：</p>
+            <audio id="audio-player" controls></audio>
+            <div style="margin-top: 15px;">
+                <a id="download-link" href="#" download="cantonese-tts.mp3" class="btn" style="display: inline-block; width: auto; padding: 10px 20px; font-size: 16px; margin-top: 10px;">
+                    📥 下載 MP3
+                </a>
             </div>
         </div>
 
-        <div class="card">
-            <h3>🎯 特色功能</h3>
-            <p>✅ <strong>完全免費</strong> - 使用 Microsoft Edge TTS 服務</p>
-            <p>✅ <strong>自然流暢</strong> - 地道廣東話發音（HiuMaan 女聲）</p>
-            <p>✅ <strong>即時生成</strong> - 幾秒內完成</p>
-            <p>✅ <strong>簡單易用</strong> - 只需傳送文字訊息</p>
-        </div>
+        <div id="status"></div>
 
         <div class="note">
-            <strong>💡 給爸爸的話：</strong><br>
-            這個服務是專門為你設計的，不用學複雜操作，
-            就像平常一樣傳訊息給我，我用語音回覆你。
-            想聽什麼就輸入什麼，我隨時都在。
+            <strong>💡 提示：</strong><br>
+            語音由 Google Translate TTS 生成（香港廣東話）<br>
+            如果播放失敗，請檢查網絡連接或重試
         </div>
 
         <div class="examples">
-            <h3 style="margin-bottom: 10px; color: #555;">常用語句範例：</h3>
-            <div class="example-item">
-                <p>多謝你，辛苦了！</p>
-            </div>
-            <div class="example-item">
-                <p>今日天氣真好，出去走走吧！</p>
-            </div>
-            <div class="example-item">
-                <p>祝你身體健康，天天開心！</p>
-            </div>
-            <div class="example-item">
-                <p>我愛你，爸爸媽媽！</p>
-            </div>
-            <div class="example-item">
-                <p>記得按時吃藥，保重身體！</p>
-            </div>
-        </div>
-
-        <div style="margin-top: 30px; text-align: center;">
-            <p style="color: #666; font-size: 14px;">
-                有任何問題，隨時在 Telegram 找我<br>
-                <strong>24 小時服務，永不間斷</strong>
-            </p>
+            <h3 style="margin-bottom: 10px; color: #555;">範例：</h3>
+            <button class="example-btn" onclick="setExample('多謝你，辛苦了！')">多謝你，辛苦了！</button>
+            <button class="example-btn" onclick="setExample('今日天氣真好，出去走走吧！')">今日天氣真好</button>
+            <button class="example-btn" onclick="setExample('祝你身體健康，天天開心！')">祝你身體健康</button>
+            <button class="example-btn" onclick="setExample('我愛你，爸爸媽媽！')">我愛你，爸爸媽媽！</button>
+            <button class="example-btn" onclick="setExample('Hello, this is a test of Cantonese TTS.')">English test</button>
         </div>
     </div>
+
+    <script>
+        function setExample(text) {
+            document.getElementById('text-input').value = text;
+        }
+
+        function showStatus(message, type) {
+            const statusDiv = document.getElementById('status');
+            statusDiv.innerHTML = message;
+            statusDiv.className = `status ${type}`;
+            statusDiv.style.display = message ? 'block' : 'none';
+        }
+
+        function generateTTS() {
+            const text = document.getElementById('text-input').value.trim();
+            const btn = document.getElementById('generate-btn');
+            const audioContainer = document.getElementById('audio-container');
+            const audioPlayer = document.getElementById('audio-player');
+            const downloadLink = document.getElementById('download-link');
+
+            if (!text) {
+                showStatus('⚠️ 請先輸入文字', 'error');
+                return;
+            }
+
+            // Disable button during generation
+            btn.disabled = true;
+            btn.textContent = '⏳ 生成中...';
+            showStatus('🔄 正在生成語音，請稍候...', 'loading');
+            audioContainer.style.display = 'none';
+
+            // Use Google Translate TTS direct URL (no fetch, just set audio src)
+            // This bypasses CORS because browser allows loading audio resources
+            const encodedText = encodeURIComponent(text);
+            const ttsUrl = `https://translate.google.com/translate_tts?ie=UTF-8&oe=UTF-8&tl=yue-HK&client=tw-ob&q=${encodedText}`;
+            
+            // Set audio source and try to play
+            audioPlayer.src = ttsUrl;
+            downloadLink.href = ttsUrl;
+            
+            // Show audio player
+            audioContainer.style.display = 'block';
+            
+            // Try to play automatically
+            audioPlayer.play().then(() => {
+                showStatus('✅ 生成成功！', 'success');
+            }).catch(error => {
+                console.error('Playback failed:', error);
+                showStatus('✅ 語音已準備好，請點擊播放', 'success');
+            });
+
+            btn.disabled = false;
+            btn.textContent = '🔊 生成語音';
+        }
+
+        // Allow Ctrl+Enter to trigger generation
+        document.getElementById('text-input').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter' && e.ctrlKey) {
+                generateTTS();
+            }
+        });
+    </script>
 </body>
 </html>
